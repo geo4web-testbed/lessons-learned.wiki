@@ -17,14 +17,14 @@ Short indexation period, and periodically re-crawled (indexation frequency).
 
 Example:
     `<?xml version="1.0" encoding="UTF-8"?>`<br />
-       `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`<br />
-          `<url>`<br />
-             `<loc>https://geo4web.apiwise.nl/gemeente/GM0307</loc>`<br />
-             `<lastmod>2016-01-01</lastmod>`<br />
-             `<changefreq>yearly</changefreq>`<br />
-             `<priority>0.8</priority>`<br />
-          `</url>`<br />
-       `</urlset>`<br />
+       `   <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`<br />
+          `      <url>`<br />
+             `         <loc>https://geo4web.apiwise.nl/gemeente/GM0307</loc>`<br />
+             `         <lastmod>2016-01-01</lastmod>`<br />
+             `         <changefreq>yearly</changefreq>`<br />
+             `         <priority>0.8</priority>`<br />
+          `      </url>`<br />
+       `   </urlset>`<br />
    
 See also: [sitemaps.org](http://www.sitemaps.org/protocol.html)
 
