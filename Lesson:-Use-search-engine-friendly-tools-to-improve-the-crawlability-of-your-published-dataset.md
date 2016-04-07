@@ -18,6 +18,7 @@ Short indexation period, high indexation frequency and high pagerank by various 
 **How to test**
 
 Crawl Stats Report in the Google Search Console
+
 Use different search engines to find your own data
 
 **Evidence**
