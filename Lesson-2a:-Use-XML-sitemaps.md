@@ -25,7 +25,18 @@ Example:<br />
              `         <priority>0.8</priority>`<br />
           `      </url>`<br />
        `   </urlset>`<br />
-   
+
+
+`<?xml version="1.0" encoding="UTF-8"?>`
+   `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`
+      `<url>`
+         `<loc>https://geo4web.apiwise.nl/gemeente/GM0307</loc>`
+         `<lastmod>2016-01-01</lastmod>`
+         `<changefreq>yearly</changefreq>`
+         `<priority>0.8</priority>`
+      `</url>`
+   `</urlset> `  
+
 See also: [sitemaps.org](http://www.sitemaps.org/protocol.html)
 
 However, XML-Sitemaps can be come very large for large (spatial) datasets.
