@@ -15,7 +15,7 @@ Short indexation period, and periodically re-crawled (indexation frequency).
 - `<changefreq>`: denotes how often is the data updated.
 - `<priority>`: priority related to other URL's in the sitemap
 
-Example:
+Example:<br />
     `<?xml version="1.0" encoding="UTF-8"?>`<br />
        `   <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`<br />
           `      <url>`<br />
