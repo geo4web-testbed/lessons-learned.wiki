@@ -4,7 +4,7 @@ If you publish your data on the Internet, and throw open the use of this data to
 **Possible approach**
 The following approaches improve the discoverability and crawlability of your published data:
 
-1.	Use XML sitemaps, 
+1.	[Use XML-sitemaps](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson:-Use-XML-sitemaps) 
 2.	Use internal links
 3.	Use persistent URI’s
 4.	Include schema.org markup
