@@ -8,15 +8,15 @@ Short indexation period, and periodically re-crawled (indexation frequency).
 
 **Possible approach**
 
-1. Create an XML-sitemap for each URL (<uri> » <loc>) you want to be crawled.
+1. Create an XML-sitemap for each URL (`<uri>` » `<loc>`) you want to be crawled.
 2. Add additional metadata to each URL:
 
-- <lastmod>: denotes when the data is last updated here. (for spatial data, put the date it is collected / measured).
-- <changefreq>: denotes how often is the data updated.
-- <priority>: priority related to other URL's in the sitemap
+- `<lastmod>`: denotes when the data is last updated here. (for spatial data, put the date it is collected / measured).
+- `<changefreq>`: denotes how often is the data updated.
+- `<priority>`: priority related to other URL's in the sitemap
 
 Example:
-    <?xml version="1.0" encoding="UTF-8"?>
+    `<?xml version="1.0" encoding="UTF-8"?>
        <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
           <url>
              <loc>https://geo4web.apiwise.nl/gemeente/GM0307</loc>
@@ -24,14 +24,13 @@ Example:
              <changefreq>yearly</changefreq>
              <priority>0.8</priority>
           </url>
-       </urlset>
+       </urlset>`
    
 See also: [sitemaps.org](http://www.sitemaps.org/protocol.html)
 
-However, <b>XML-Sitemaps</b> can be come very large for large (spatial) datasets.
+However, XML-Sitemaps can be come very large for large (spatial) datasets.
 
-<iframe src="www.geonovum.nl" width="200px" height="200px"></iframe>
-<script type="text/javascript">console.log('Hello World!');</script>
+<iframe src="www.geonovum.nl" width="200" height="200"></iframe>
 
 **How to test**
 
