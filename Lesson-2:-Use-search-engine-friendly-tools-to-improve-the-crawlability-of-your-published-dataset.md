@@ -19,7 +19,7 @@ d.	Include schema.org markup<br />
 
 **How to test**
 
-Crawl Stats Report in the Google Search Console
+<small>Crawl Stats Report in the Google Search Console</small>
 
 Use different search engines to find your own data
 
