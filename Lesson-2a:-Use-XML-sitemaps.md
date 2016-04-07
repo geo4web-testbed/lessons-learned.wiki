@@ -16,9 +16,9 @@ Short indexation period, and periodically re-crawled (indexation frequency).
 - `<priority>`: priority related to other URL's in the sitemap
 
 Example:
-    `<?xml version="1.0" encoding="UTF-8"?>
-       <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-          <url>
+    `<?xml version="1.0" encoding="UTF-8"?>'
+       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+          '<url>'
              <loc>https://geo4web.apiwise.nl/gemeente/GM0307</loc>
              <lastmod>2016-01-01</lastmod>
              <changefreq>yearly</changefreq>
