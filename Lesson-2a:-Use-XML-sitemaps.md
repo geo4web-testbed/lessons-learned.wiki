@@ -1,9 +1,11 @@
 Use XML-sitemaps to inform search engines about pages available for crawling.
 
 **Why?**
+
 XML-sitemaps are an easy way to inform search engines about pages / data you want to be crawled. An XML-sitemaps lists URLS and additional metadata about each URL. 
 
 **Intended outcome**
+
 Short indexation period, and periodically re-crawled (indexation frequency).
 
 **Possible approach**
