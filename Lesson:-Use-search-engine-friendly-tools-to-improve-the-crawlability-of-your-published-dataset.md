@@ -1,6 +1,12 @@
+Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
+
 **Why?**
 
 If you publish your data on the Internet, and throw open the use of this data to others, then you want it to be used. But then it is important that it can be found by others using a random search engine.  To get listed in a search engine, your data much be crawled first, so it needs to be discovered first.
+
+**Intended outcome**
+
+Short indexation period, high indexation frequency and high pagerank by various search engines.
 
 **Possible approach**
 
@@ -10,10 +16,6 @@ The following approaches improve the discoverability and crawlability of your pu
 2.	Use internal links
 3.	Use persistent URI’s
 4.	Include schema.org markup
-
-**Intended outcome**
-
-Short indexation period, high indexation frequency and high pagerank by various search engines.
 
 **How to test**
 
