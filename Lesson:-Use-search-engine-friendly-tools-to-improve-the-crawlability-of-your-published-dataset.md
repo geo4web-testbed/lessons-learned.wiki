@@ -3,10 +3,10 @@ If you publish your data on the Internet, and throw open the use of this data to
 
 **Possible approach**
 The following approaches improve the discoverability and crawlability of your published data:
-1. Use XML sitemaps, 
-2. Use internal links
-3. Use persistent URI’s
-4. Include schema.org markup
+1. 1. Use XML sitemaps, 
+1. 2. Use internal links
+1. 3. Use persistent URI’s
+1. 4. Include schema.org markup
 
 **Intended outcome**
 Short indexation period, high indexation frequency and high pagerank by various search engines.
