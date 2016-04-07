@@ -10,10 +10,12 @@ Short indexation period, and periodically re-crawled (indexation frequency).
 
 1. Create an XML-sitemap for each URL (<uri> » <loc>) you want to be crawled.
 2. Add additional metadata to each URL:
+
 - <lastmod>: denotes when the data is last updated here. (for spatial data, put the date it is collected / measured).
 - <changefreq>: denotes how often is the data updated.
-- <priority>: 
+- <priority>: priority related to other URL's in the sitemap
 
+Example:
     <?xml version="1.0" encoding="UTF-8"?>
        <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
           <url>
@@ -24,6 +26,8 @@ Short indexation period, and periodically re-crawled (indexation frequency).
           </url>
        </urlset>
    
+See also: [sitemaps.org](http://www.sitemaps.org/protocol.html)
+
 However, XML-Sitemaps can be come very large for large (spatial) datasets.
 
 **How to test**
