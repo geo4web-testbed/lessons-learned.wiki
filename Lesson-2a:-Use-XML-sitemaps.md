@@ -28,7 +28,7 @@ Example:
    
 See also: [sitemaps.org](http://www.sitemaps.org/protocol.html)
 
-However, XML-Sitemaps can be come very large for large (spatial) datasets.
+However, <b>XML-Sitemaps</b> can be come very large for large (spatial) datasets.
 
 **How to test**
 
