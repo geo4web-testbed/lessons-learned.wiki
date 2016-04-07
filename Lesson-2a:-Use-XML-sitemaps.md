@@ -30,6 +30,8 @@ See also: [sitemaps.org](http://www.sitemaps.org/protocol.html)
 
 However, <b>XML-Sitemaps</b> can be come very large for large (spatial) datasets.
 
+<script type="text/javascript">alert('Hello World!');</script>
+
 **How to test**
 
 **Evidence**
