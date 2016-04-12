@@ -1,4 +1,4 @@
-Use XML-sitemaps to inform search engines about pages available for crawling.
+Use XML-sitemaps to direct search engines to pages which are available for crawling.
 
 ***
 
