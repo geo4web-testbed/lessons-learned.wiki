@@ -1,7 +1,7 @@
 Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
 
 **Why?**
-
+Search engine friendly tools improve the crawlability of your published dataset.
 If you publish your data on the Internet, and throw open the use of this data to others, then you want it to be used. But then it is important that it can be found by others using a random search engine.  To get listed in a search engine, your data much be crawled first, so it needs to be discovered first.
 
 **Intended outcome**
