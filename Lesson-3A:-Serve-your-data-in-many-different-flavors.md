@@ -1,4 +1,4 @@
-
+So many developers and devices, so many flavors. Make it flexible to switch between different flavors, i.e. data formats.
 
 ***
 
