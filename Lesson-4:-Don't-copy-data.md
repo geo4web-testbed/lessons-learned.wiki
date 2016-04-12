@@ -8,6 +8,8 @@ CSW, WFS, GML, iso19139, INSPIRE conventions are quite fit for being used as a b
 
 #####Possible approach
 
+, use proxy
+
 #####How to test
 
 #####Evidence
