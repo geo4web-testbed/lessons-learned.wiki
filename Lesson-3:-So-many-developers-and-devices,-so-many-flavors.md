@@ -1,4 +1,4 @@
-Bedien de grote set van onbekende ontwikkelaars en devices op z'n wenken.
+You have to deal with the large set of unknown developers and devices.
 
 ***
 
@@ -6,6 +6,7 @@ Bedien de grote set van onbekende ontwikkelaars en devices op z'n wenken.
 Grootste bereik doelgroep, data op maat voor iedereen
 
 #####Intended outcome
+Serve the large set of unknown developers and devices at its beck and call
 
 #####Possible approach
 
