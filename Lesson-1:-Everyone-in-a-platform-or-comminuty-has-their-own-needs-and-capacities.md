@@ -15,7 +15,7 @@ These features increase the ease of use and intended use:
 
 a. [Make sure the needle can be found in the haystack](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1a:-Make-sure-the-needle-can-be-found-in-the-haystack)<br />
 b. [Keep it simple](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1b:-Keep-it-simple)<br />
-
+c. [Think carefully about who is allowed to do what] (https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1c:-Think-carefully-about-who-is-allowed-to-do-what)
 
 3. _Grant privileges and roles to users (aka user management),_ for example work with a base layer and an edit layer, whereby the owner of the dataset (who is responsible for the correctness of the data) can commit changes made by an ordinary user from the edit layer to the base layer.
 4. _Translate the terminology of the data into the language of the user_, 
