@@ -24,3 +24,5 @@ d.	Include schema.org markup<br />
 Use different search engines to find your own data
 
 **Evidence**
+
+Search engines are a black box. This makes it really unpredictable and labor-intensive to use them to collect evidence for a certain approach. Alternatively, you would need to create your own search engine to demonstrate what search engines will be able to achieve in future. 
