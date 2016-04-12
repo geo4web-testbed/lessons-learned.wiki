@@ -12,8 +12,11 @@ A platform that adapts the data and features to the user, which is easy to use, 
 User centred design of the platform applies: extensive attention should be given to needs, wants and limitations of the end-user. The platform has to be kept as simple as possible, in order to make it approachable for expert and non-expert owners and users of spatial data.
 
 These features increase the ease of use and intended use:
+
 a. [Make sure the needle can be found in the haystack](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1a:-Make-sure-the-needle-can-be-found-in-the-haystack)
 b. [Keep it simple](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1b:-Keep-it-simple)
+
+
 3. _Grant privileges and roles to users (aka user management),_ for example work with a base layer and an edit layer, whereby the owner of the dataset (who is responsible for the correctness of the data) can commit changes made by an ordinary user from the edit layer to the base layer.
 4. _Translate the terminology of the data into the language of the user_, 
 for example, create a link table to convert from formal designation 'greening' to plain language 'park'. 
