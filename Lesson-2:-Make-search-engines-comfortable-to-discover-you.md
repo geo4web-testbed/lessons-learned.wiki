@@ -1,4 +1,4 @@
-Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
+If you really want to be crawled then make it comfortable for search engines to discover your data. Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
 
 **Why?**
 
