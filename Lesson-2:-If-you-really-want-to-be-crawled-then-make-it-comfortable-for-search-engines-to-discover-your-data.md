@@ -12,12 +12,12 @@ Short indexation period, high indexation frequency and high pagerank by various 
 **Possible approach**
 
 The following approaches improve the discoverability and crawlability of your published data:
-
-a.	[Use XML-sitemaps](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson:-Use-XML-sitemaps)<br />
-b.	[Use internal links](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-2b:-Use-internal-links)<br />
-c.	Use persistent URI’s<br />
-d.	Include schema.org markup<br />
-
+<ol type="A">
+<li>[Use XML-sitemaps](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson:-Use-XML-sitemaps)</li>
+<li>[Use internal links](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-2b:-Use-internal-links)</li>
+<li>[Use persistent URI’s]( )</li>
+<li>[Include schema.org markup]()</li>
+</ol>
 **How to test**
 
 <small>Crawl Stats Report in the Google Search Console</small>
