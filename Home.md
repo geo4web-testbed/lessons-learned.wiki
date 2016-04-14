@@ -1,4 +1,8 @@
 # Introduction
 
 
-[Lesson 1: Provide a spatial data platform that is in line with user needs, expertise and tasks](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1:-Provide-a-spatial-data-platform-that-is-in-line-with-user-needs,-expertise-and-tasks) 
+
+
+[Lesson 1: Everyone in a platform or comminuty has their own needs and capacities](/geo4web-testbed/lessons-learned/wiki/Lesson-1:-Everyone-in-a-platform-or-comminuty-has-their-own-needs-and-capacities)
+
+[Lesson 1A: Make sure the needle can be found in the haystack](/geo4web-testbed/lessons-learned/wiki/Lesson-1A:-Make-sure-the-needle-can-be-found-in-the-haystack)
