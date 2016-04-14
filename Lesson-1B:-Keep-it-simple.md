@@ -27,12 +27,12 @@ Alternatively if the CRS is missing, you could more or less distract or predict 
 
 After uploading a spatial data set, 
 * a coordinate transformation can be runned on the dataset, for example using PostGIS `ST_Transform(geom, 4326)` to transform geometry to CRS WGS'84.
-* the dataset can be reprojected upon visualization, for example using Leaflet plugin [Proj4Leaflet](https://github.com/kartena/Proj4Leaflet) by adding `'crs': {
+* the dataset can be reprojected upon visualization, for example using Leaflet plugin [Proj4Leaflet](https://github.com/kartena/Proj4Leaflet) by adding <br />`'crs': {
     'type': 'name',
     'properties': {
         'name': 'urn:ogc:def:crs:EPSG::26915'
       }
-    }` to GeoJSON-features.
+    }` <br />to GeoJSON-features.
 
 ***
 ######How to test
