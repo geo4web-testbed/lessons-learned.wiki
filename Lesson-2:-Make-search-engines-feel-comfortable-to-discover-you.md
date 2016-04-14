@@ -6,6 +6,7 @@ Search engine friendly tools improve the crawlability of your published dataset.
 If you publish your data on the Internet, and throw open the use of this data to others, then you want it to be used. But then it is important that it can be found by others using a random search engine.  To get listed in a search engine, your data much be crawled first, so it needs to be discovered first.
 
 **Intended outcome**
+Short > Time to First Succesfull Call.
 
 Short indexation period, high indexation frequency and high pagerank by various search engines.
 
@@ -18,9 +19,11 @@ The following search engine-friendly tools may improve the discoverability and c
 <li>[Use internal links](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-2b:-Use-internal-links)</li>
 <li>[Use persistent URI’s]( )</li>
 <li>[Include schema.org markup]()</li>
+
 </ol>
 **How to test**
-
+The First Time 
+Time to First Succesfull 
 
 https://github.com/geo4web-testbed/topic3/wiki/Developer-Experience#monitoring
 <small>Crawl Stats Report in the Google Search Console</small>
