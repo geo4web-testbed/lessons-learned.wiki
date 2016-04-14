@@ -21,6 +21,8 @@ The following search engine-friendly tools may improve the discoverability and c
 </ol>
 **How to test**
 
+
+https://github.com/geo4web-testbed/topic3/wiki/Developer-Experience#monitoring
 <small>Crawl Stats Report in the Google Search Console</small>
 
 Use different search engines to find your own data
