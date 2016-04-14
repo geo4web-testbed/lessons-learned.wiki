@@ -4,7 +4,7 @@
 
 #####Why
 
-Registries, and especially the base registries, need proper uri management. Records should be made available on a unique persistent uri, so other registries can use those uri's to create links between the registries. 
+Registries, and especially the base registries, need proper uri management. Records should be made available on a unique persistent uri, which enables to link registries to so other registries can use those uri's to create links between the registries. 
 
 #####Intended outcome
 
