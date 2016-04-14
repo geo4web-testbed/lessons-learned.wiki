@@ -11,7 +11,8 @@ A platform that enables to easily upload and publish spatial data sets.
 
 ***
 ######Possible approach
-Some examples are:
+Keep complicated stuff behind the front door.
+For example:
 
 Do not ask users to fill in a coordinate reference system (CRS) if they upload a spatial data set.
 Generally, the CRS can be detected from the CRS embedded in the file:
