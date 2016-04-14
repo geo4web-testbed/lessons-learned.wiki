@@ -30,9 +30,9 @@ After uploading a spatial data set,
 * the dataset can be reprojected upon visualization, for example using Leaflet plugin [Proj4Leaflet](https://github.com/kartena/Proj4Leaflet) by adding <br />`'crs': {
     'type': 'name',
     'properties': {
-        'name': 'urn:ogc:def:crs:EPSG::26915'
+        'name': 'urn:ogc:def:crs:EPSG::4326'
       }
-    }` <br />to GeoJSON-features.
+    }` <br />to reproject GeoJSON-features to WGS'84.
 
 ***
 ######How to test
