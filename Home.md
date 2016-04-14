@@ -6,3 +6,4 @@
 [Lesson 1: Everyone in a platform or comminuty has their own needs and capacities](/geo4web-testbed/lessons-learned/wiki/Lesson-1:-Everyone-in-a-platform-or-comminuty-has-their-own-needs-and-capacities)
 
 [Lesson 1A: Make sure the needle can be found in the haystack](/geo4web-testbed/lessons-learned/wiki/Lesson-1A:-Make-sure-the-needle-can-be-found-in-the-haystack)
+Datasets can be very large, so provide good search functions to let users find the needle in the haystack.
