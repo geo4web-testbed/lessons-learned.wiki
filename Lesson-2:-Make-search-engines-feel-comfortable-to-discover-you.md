@@ -1,17 +1,18 @@
 If you want your dataset to be crawled by search engines then make it comfortable them to discover your dataset. 
 
-**Why?**
+***
+######Why?
 
 Search engine friendly tools improve the crawlability of your published dataset.
 If you publish your data on the Internet, and throw open the use of this data to others, then you want it to be used. But then it is important that it can be found by others using a random search engine.  To get listed in a search engine, your data much be crawled first, so it needs to be discovered first.
 
-**Intended outcome**
+######Intended outcome
 
 A short _Time to First Succesfull Call_
 
 Short indexation period, high indexation frequency and high pagerank by various search engines.
 
-**Possible approach**
+######Possible approach
 Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
 
 The following search engine-friendly tools may improve the discoverability and crawlability of your published dataset:
@@ -22,7 +23,8 @@ The following search engine-friendly tools may improve the discoverability and c
 <li>[Include schema.org markup]()</li>
 
 </ol>
-**How to test**
+
+######How to test
 Evaluate your Time to First Succesfull 
 
 
@@ -30,6 +32,6 @@ Evaluate your Time to First Succesfull
 
 Use different search engines to find your own data
 
-**Evidence**
+######Evidence
 
 Search engines are a black box. This makes it really unpredictable and labor-intensive to use them to collect evidence for a certain approach. Alternatively, you would need to create your own search engine to demonstrate what search engines will be able to achieve in future. 
