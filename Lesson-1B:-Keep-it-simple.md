@@ -1,16 +1,16 @@
 Users generally want things that are easy to learn and use. So keep your platform as simple as possible...
 
 ######Why
-Because different users have different expertise,So, do not bother user with specialist features, data or  in your their knowledge and skills
-
-For example GIS-experts have more experience in editing topographic objects in a map, then a non-GIS-user. 
+Because different users have different expertise. So, do not bother user with specialist features, data or  in your their knowledge and skills. For example GIS-experts have more experience in editing and converting map objects, then a non-GIS-user. 
 
 
 ***
 ######Intended outcome
+
+A platform that enables to easily upload and publish spatial data sets. 
+
 ***
 ######Possible approach
-
 Some examples are:
 
 Do not ask users to fill in a coordinate reference system (CRS) if they upload a spatial data set.
@@ -30,5 +30,7 @@ After uploading a spatial data set,
 
 ***
 ######How to test
+Usability testing
+
 ***
 ######Evidence
