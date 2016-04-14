@@ -1,12 +1,34 @@
+Users generally want things that are easy to learn and use. So keep your platform as simple as possible...
+
 ######Why
-Because different users have different expertise, for example GIS-experts have more experience in editing topographic objects in a map, then a non-GIS-user.
+Because different users have different expertise,So, do not bother user with specialist features, data or  in your their knowledge and skills
+
+For example GIS-experts have more experience in editing topographic objects in a map, then a non-GIS-user. 
+
+
 ***
 ######Intended outcome
 ***
 ######Possible approach
-Hide specialists functions for non-expert users, for example do not give ordinary users the option to perform coordinate transformation.
+
+Some examples are:
+
+Do not ask users to fill in a coordinate reference system (CRS) if they upload a spatial data set.
+Generally, the CRS can be detected from the CRS embedded in the file:
+
+GeoJSON:
+-- TODO example GeoJSON--
+
+Geography Markup Language (GML):
+-- TODO example GML --
+
+Alternatively if the CRS is missing, you could more or less distract of predict based on the user profile. For example, a user from The Netherlands will most likely upload a spatial dataset having CRS [WGS'84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84) (EPSG:4326), with coordinates between -90;+90 (lon) and -180;+180 (lat) or CRS [Rijksdriehoekstelsel](https://en.wikipedia.org/wiki/Geography_of_the_Netherlands#Statistics) with  coordinates between 0,000;300,000 (x) and 300,000;600,000 (y).
+
+After uploading a spatial data set, 
+* a coordinate transformation can be runned on the dataset, for example using PostGIS ST_Transform(geom, 4326) to transform to WGS'84.
+* the dataset can be reprojected upon visualization, for example using Leaflet plugin [Proj4Leaflet](https://github.com/kartena/Proj4Leaflet).
+
 ***
 ######How to test
 ***
 ######Evidence
-
