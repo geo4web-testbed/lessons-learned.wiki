@@ -22,7 +22,7 @@ GeoJSON:
 Geography Markup Language (GML):
 -- TODO example GML --
 
-Alternatively if the CRS is missing, you could more or less distract of predict based on the user profile. For example, a user from The Netherlands will most likely upload a spatial dataset having CRS [WGS'84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84) (EPSG:4326), with coordinates between -90;+90 (lon) and -180;+180 (lat) or CRS [Rijksdriehoekstelsel](https://en.wikipedia.org/wiki/Geography_of_the_Netherlands#Statistics) with  coordinates between 0,000;300,000 (x) and 300,000;600,000 (y).
+Alternatively if the CRS is missing, you could more or less distract or predict the CRS based on the user profile. For example, a user from The Netherlands will most likely upload a spatial dataset having CRS [WGS'84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84) (EPSG:4326), with coordinates between -90;+90 (lon) and -180;+180 (lat) or CRS [Rijksdriehoekstelsel](https://en.wikipedia.org/wiki/Geography_of_the_Netherlands#Statistics) with  coordinates between 0,000;300,000 (x) and 300,000;600,000 (y).
 
 After uploading a spatial data set, 
 * a coordinate transformation can be runned on the dataset, for example using PostGIS ST_Transform(geom, 4326) to transform to WGS'84.
