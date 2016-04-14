@@ -13,10 +13,18 @@ User centred design of the platform applies: extensive attention should be given
 
 These features increase the ease of use and intended use:
 <ol type="A">
-<li>[Make sure the needle can be found in the haystack](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1a:-Make-sure-the-needle-can-be-found-in-the-haystack)</li>
-<li>[Keep it simple](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1b:-Keep-it-simple)</li>>
-<li>[Think carefully about who is allowed to do what] (https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1c:-Think-carefully-about-who-is-allowed-to-do-what)</li>
-<li>[ ] () </li>
+  <li>
+     <a href="/geo4web-testbed/lessons-learned/wiki/Lesson-1A:-Make-sure-the-needle-can-be-found-in-the-haystack" class="wiki-page-link">Make sure the needle can be found in the haystack</a>
+    </li>
+    <li>
+     <a href="/geo4web-testbed/lessons-learned/wiki/Lesson-1B:-Keep-it-simple" class="wiki-page-link">Keep it simple</a>
+    </li>
+    <li>
+     <a href="/geo4web-testbed/lessons-learned/wiki/Lesson-1C:-Think-carefully-about-who-is-allowed-to-do-what" class="wiki-page-link">Think carefully about who is allowed to do what</a>
+    </li>
+    <li>
+     <a href="/geo4web-testbed/lessons-learned/wiki/Lesson-1D:-Each-speaks-its-own-language-and-lives-in-his-own-world" class="wiki-page-link">Each speaks its own language and lives in his own world</a>
+    </li>
 </ol>
 
 #####How to test
