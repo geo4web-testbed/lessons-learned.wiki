@@ -7,7 +7,7 @@ If you publish your data on the Internet, and throw open the use of this data to
 
 **Intended outcome**
 
-Short > Time to First Succesfull Call.
+A short _Time to First Succesfull Call_
 
 Short indexation period, high indexation frequency and high pagerank by various search engines.
 
@@ -23,10 +23,9 @@ The following search engine-friendly tools may improve the discoverability and c
 
 </ol>
 **How to test**
-The First Time 
-Time to First Succesfull 
+Evaluate your Time to First Succesfull 
 
-https://github.com/geo4web-testbed/topic3/wiki/Developer-Experience#monitoring
+
 <small>Crawl Stats Report in the Google Search Console</small>
 
 Use different search engines to find your own data
