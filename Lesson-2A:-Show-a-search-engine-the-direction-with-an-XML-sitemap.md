@@ -9,12 +9,12 @@ XML-sitemaps are an easy way to inform search engines about pages / data you wan
 
 **Intended outcome**
 
-Short indexation period, and periodically re-crawled (indexation frequency).
+Short indexation period, and periodically re-crawled (based on indicated indexation frequency).
 
 **Possible approach**
 
-1. Create an XML-sitemap for each URL (`<uri>` » `<loc>`) you want to be crawled.
-2. Add additional metadata to each URL:
+Create an XML-sitemap for each URL (`<uri>` » `<loc>`) you want to be crawled.
+Add additional metadata to each URL:
 
 - `<lastmod>`: denotes when the data is last updated here. (for spatial data, put the date it is collected / measured).
 - `<changefreq>`: denotes how often is the data updated.
