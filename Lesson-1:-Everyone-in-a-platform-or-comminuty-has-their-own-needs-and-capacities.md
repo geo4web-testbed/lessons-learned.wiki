@@ -13,7 +13,7 @@ User centred design of the platform applies: extensive attention should be given
 
 These features increase the ease of use and intended use:
 <ol type="A">
-<li type="A">[Make sure the needle can be found in the haystack](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1a:-Make-sure-the-needle-can-be-found-in-the-haystack)</li>
+<li>[Make sure the needle can be found in the haystack](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1a:-Make-sure-the-needle-can-be-found-in-the-haystack)</li>
 <li>[Keep it simple](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1b:-Keep-it-simple)</li>>
 <li>[Think carefully about who is allowed to do what] (https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-1c:-Think-carefully-about-who-is-allowed-to-do-what)</li>
 <li>[ ] () </li>
