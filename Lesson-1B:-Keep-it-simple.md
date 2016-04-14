@@ -1,6 +1,6 @@
 > Users generally want things that are easy to learn and use. So keep your spatial data publication platform as simple as possible...
 
-#####Why
+#####Why?
 Because different users have different expertise. So, do not bother user with specialist features, data or  in your their knowledge and skills. For example GIS-experts have more experience in editing and converting map objects, then a non-GIS-user. 
 
 #####Intended outcome
@@ -32,7 +32,7 @@ After uploading a spatial data set,
     }` <br />to reproject GeoJSON-features to WGS'84.
 
 
-#####How to test
+#####How to test?
 Usability testing
 
 
