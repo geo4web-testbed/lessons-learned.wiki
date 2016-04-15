@@ -15,7 +15,11 @@ Do not ask users to fill in a coordinate reference system (CRS) if they upload a
 Generally, the CRS can be detected from the CRS embedded in the file:
 
 GeoJSON:
--- TODO example GeoJSON--
+
+`{1 <br />
+`"type": "FeatureCollection",`<br />
+`"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },`<br />
+`"features": [ ...`<br />
 
 Geography Markup Language (GML):
 -- TODO example GML --
