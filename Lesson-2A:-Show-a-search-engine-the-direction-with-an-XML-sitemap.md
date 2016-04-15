@@ -1,13 +1,10 @@
-Use XML-sitemaps to direct search engines to pages which are available for crawling.
+> Find something is much easier if you know where to go. Use XML-sitemaps to direct search engines to pages or data objects which are available for crawling.
 
-***
+#####Why?
 
+XML-sitemaps are an easy way to inform search engines about pages or data object you want to be crawled. An XML-sitemaps lists URLS and additional metadata about each URL. 
 
-**Why?**
-
-XML-sitemaps are an easy way to inform search engines about pages / data you want to be crawled. An XML-sitemaps lists URLS and additional metadata about each URL. 
-
-**Intended outcome**
+#####Intended outcome
 
 Short indexation period, and periodically re-crawled (based on indicated indexation frequency).
 
