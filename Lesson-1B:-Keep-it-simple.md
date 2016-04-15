@@ -16,7 +16,7 @@ Generally, the CRS can be detected from the CRS embedded in the file:
 
 GeoJSON:
 
-`{1 <br />
+`{` <br />
 `"type": "FeatureCollection",`<br />
 `"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },`<br />
 `"features": [ ...`<br />
