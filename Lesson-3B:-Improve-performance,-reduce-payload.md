@@ -3,9 +3,7 @@
 #####Why
 Performance counts for developers. Why? Because performance counts for restive users. 
 
-Spatial datasets are often highly accurate, highly detailed and are quite large in number of objects and megabytes.
-
-Suppose you have such a nice and superb HD data set, and have intentions to publish gigabytes of data on the web. If you do nothing about reduction or simplification, your dataset will be useless for quick-responsive apps and services.
+Spatial datasets are often highly accurate, highly detailed and are quite large in number of objects and megabytes. Suppose you have such a nice and superb HD data set, and have intentions to publish gigabytes of data on the web. If you do nothing about reduction or simplification, your dataset will be useless for quick-responsive apps and services.
 
 #####Intended outcome
 Efficiently load, though
