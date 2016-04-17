@@ -1,6 +1,4 @@
-> Here you can read about the lessons learned from the _Geodata on the Web_ testbed. The scope of this testbed is ... --TODO--.
-
-Spatial data is seen as something difficult. But eventually, it is just data. That is why we try to avoid to talk about spatial data. Because the lessons learned also apply to any other data sets.
+> Here you can read about the lessons learned from the _Geodata on the Web_ testbed. The scope of this testbed is ... --TODO--. Spatial data is seen as something difficult. But eventually, it is just data. That is why we try to avoid to talk about spatial data. Because the lessons learned also apply to any other data sets.
 
 
 As you read this, most likely you are a (spatial) data owner or provider and think about publishing your data as open data on the WWW. 
