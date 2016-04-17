@@ -5,7 +5,7 @@ As you read this, most likely you are a (spatial) data owner or provider and thi
 
 That's probably because you've heard that open data can create added value. Or because other people can create new applications using the same data. And this also fits in with the idea of one-time gathering for multiple use.
 
-All beautiful thoughts, but...
+All beautiful thoughts, _BUT_...
 
 Basically, you have two options: 
 * Option 1) just put your data on the web the way YOU want it.
