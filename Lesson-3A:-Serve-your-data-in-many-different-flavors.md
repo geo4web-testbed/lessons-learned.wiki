@@ -1,6 +1,4 @@
-> So many developers and devices, so many flavors. Serve your data in as many flavors as possible to reach the widest possible audience.
-
-***
+> _So many developers and devices, so many flavors. Serve your data in as many flavors as possible to reach the widest possible audience._
 
 #####Why
 
