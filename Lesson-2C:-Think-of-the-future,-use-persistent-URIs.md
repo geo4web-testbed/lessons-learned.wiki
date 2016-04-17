@@ -19,8 +19,9 @@ We recommend the Dutch URI Strategy or the (see Evidence).
 Testing a URI-strategy is done using...
 
 #####Evidence
+We discovered that the ... is the best URI-strategy handled by search engines (and if we say search engines, we mostly mean Google or Bing).
 
-The best URI-strategy is the ....
+
 
 
 
