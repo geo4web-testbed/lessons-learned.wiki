@@ -16,7 +16,7 @@ Support the discoverability and crawlability of your published dataset by search
 
 The following search engine-friendly tools may improve the discoverability and crawlability of your published dataset:
 <ol type="A">
-<li> <a href="/geo4web-testbed/lessons-learned/wiki/Lesson-2A:-Show-a-search-engine-the-direction-with-an-XML-sitemap">Use XML-sitemaps</a></li>
+<li> <a href="/geo4web-testbed/lessons-learned/wiki/Lesson-2A:-Show-a-search-engine-the-direction-with-an-XML-sitemap">Show a search engine the direction with an XML sitemap</a></li>
 <li><a href="/geo4web-testbed/lessons-learned/wiki/Lesson-2B:-Foster-to-link-everything-with-everything">Foster to link everything with everything</a></li>
 <li><a href="https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-2C:-Think-of-the-future,-use-persistent-URIs">Think of the future, use persistent URIs</a></li>
 <li><a href="https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-2D:-Make-use-of-the-structure,-include-schema.org-markup">Make use of the structure, include schema.org-markup/a></li>
