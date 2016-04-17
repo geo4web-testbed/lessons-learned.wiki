@@ -14,7 +14,7 @@ This is something what most authorities do: drop the data on the WWW in the mann
 Publishing data as open data is one thing, but then you're not there yet.
 
 * Option 2) put the data on the web, so that OTHERS can get the most out. 
-Notice the differences: make it _available_ for use as in option 1 or make it _suitable_ for use as in option 2. 
+Notice the difference: make it _available_ for use as in option 1 or make it _suitable_ for use as in option 2. 
 
 Option 2 may be asking a little more effort, but with the lessons learned we hope to give some handles in order to achieve this anyway.
 
