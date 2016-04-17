@@ -2,15 +2,15 @@
 
 #####Why
 
-Make it flexible to switch between different flavors, i.e. data formats.
+In most of the cases the scope of the project limits as much as possible to 1. If that's so, you should temper your expectations of adoption and make sure you leave room for future formats right from the beginning. This can be achieved by defining a good [**content-negotiation**](https://www.w3.org/Protocols/rfc2616/rfc2616-sec12.html) strategy. 
 
 
 #####Intended outcome
+Make it flexible to switch between different flavors to serve the large set of unknown developers and devices.
 
 #####Possible approach
 Use:
-- Content-negotation
-
+- Content-negotation using accept-headers
 - Parametrized formats and selection queries
 
 #####How to test
