@@ -1,4 +1,4 @@
-> _If you want your dataset to be crawled by search engines then make it comfortable them to discover your dataset._ 
+> _If you want your dataset to be crawled by search engines then make it comfortable for them to discover your dataset._ 
 
 ######Why?
 
