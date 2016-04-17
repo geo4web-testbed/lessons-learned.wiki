@@ -1,4 +1,4 @@
-> "What's in a name? That which we call a rose.<br /> By any other name would smell as sweet."<br /><br/ > Romeo and Juliet (II, ii, 1-2)
+> _ "What's in a name? That which we call a rose.<br /> By any other name would smell as sweet."<br /><br/ >_<small>Romeo and Juliet (II, ii, 1-2)</small>
 
 #####Why
 
