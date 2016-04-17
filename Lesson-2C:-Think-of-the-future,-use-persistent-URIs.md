@@ -1,4 +1,4 @@
-> Publish data in registraties on unique persistent URIs to ensure links between data sets are available, attainable and sustainable in the future.
+> _Publish data in registraties on unique persistent URIs to ensure links between data sets are available, attainable and sustainable in the future._
 
 #####Why
 
