@@ -14,11 +14,3 @@ This is something what most authorities doen: drop the data in the manner and wi
 Option 2) put the data on the web, so that OTHERS can get the most out. 
 Notice the differences: make it _available_ for use as in option 1 or make it _suitable_ for use as in option 2. Option 2 may be asking a little more effort, but with the lessons learned we hope to give some handles in order to achieve this anyway.
 
-Spatial data is seen as something difficult. But eventually, it is just data. That is why we try to avoid to talk about spatial data. These are the lessons learned from the Geodata on the Web testbed. But we do not talk about spatial data, we talk about data. Because the lessons learned also apply to any other data sets.
-
-Option 2 may be asking a little more effort, but with the lessons from this testbed
-
-[Lesson 1: Everyone in a platform or comminuty has their own needs and capacities](/geo4web-testbed/lessons-learned/wiki/Lesson-1:-Everyone-in-a-platform-or-comminuty-has-their-own-needs-and-capacities)
-
-[Lesson 1A: Make sure the needle can be found in the haystack](/geo4web-testbed/lessons-learned/wiki/Lesson-1A:-Make-sure-the-needle-can-be-found-in-the-haystack)<br />
-Datasets can be very large, so good search functions are required to let users find the needle in the haystack.
