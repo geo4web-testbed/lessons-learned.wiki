@@ -1,4 +1,4 @@
-> High Definition (HD) data is not alway necessary. Performance counts for developers. So: downgrade your data, reduce the payload and improve performance.
+> _High Definition (HD) data is not alway necessary. Performance counts for developers. So: downgrade your data, reduce the payload and improve performance._
 
 #####Why
 Performance counts for developers. Why? Because performance counts for restive users. 
