@@ -1,6 +1,5 @@
-If you want your dataset to be crawled by search engines then make it comfortable them to discover your dataset. 
+> If you want your dataset to be crawled by search engines then make it comfortable them to discover your dataset. 
 
-***
 ######Why?
 
 Search engine friendly tools improve the crawlability of your published dataset.
