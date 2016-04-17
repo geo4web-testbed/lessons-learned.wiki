@@ -1,4 +1,4 @@
-> You have to deal with the large set of unknown developers and devices.
+> Face it: you have to deal with the large set of unknown developers and devices._
 
 #####Why
 Grootste bereik doelgroep, data op maat voor iedereen
