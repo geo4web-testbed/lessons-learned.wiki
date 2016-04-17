@@ -1,4 +1,4 @@
-> In a platform or community, each has its own role, knowledge and responsibility. This requires that access rights to data and features to view or edit data are assigned to different users.
+> _In a platform or community, each has its own role, knowledge and responsibility. This requires that access rights to data and features to view or edit data are assigned to different users._
 
 #####Why
 Because different users have different tasks, qualifications and responsibilities, for example sensitive information from a public data set is not available to ordinary users.
