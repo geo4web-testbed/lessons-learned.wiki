@@ -9,7 +9,8 @@ All beautiful thoughts, but...
 
 Basically, you have two options: 
 * Option 1) just put your data on the web the way YOU want it.
-This is something what most authorities doen: drop the data in the manner and with the data formats as they also use it internally in their own organsation. Publishing data as open data is one thing, but then you're not there yet.
+This is something what most authorities do: drop the data on the WWW in the manner and with the data formats as they also use it internally in their own organsation. Publishing data as open data is one thing, but then you're not there yet.
+
 * Option 2) put the data on the web, so that OTHERS can get the most out. 
 Notice the differences: make it _available_ for use as in option 1 or make it _suitable_ for use as in option 2. Option 2 may be asking a little more effort, but with the lessons learned we hope to give some handles in order to achieve this anyway.
 
