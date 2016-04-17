@@ -1,4 +1,4 @@
-> Be aware that you don't just publish data on the web, by doing so you create data on the web, others will start to link to your data, thus creating added value for your data 
+> _Be aware that you don't just publish data on the web, by doing so you create data on the web, others will start to link to your data, thus creating added value for your data._
 
 #####Why?
 Internal links in the dataset implicate that there are other resources in the dataset as well.
