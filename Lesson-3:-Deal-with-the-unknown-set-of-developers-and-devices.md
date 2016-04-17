@@ -1,4 +1,4 @@
-> The unknown is out there: you have to deal with the large set of unknown developers and devices.
+> _The unknown is out there: you have to deal with the large set of unknown developers and devices._ 
 
 #####Why
 Put something on the internet and basically everyone can reach it. The same applies if you publish a dataset as open data. 
