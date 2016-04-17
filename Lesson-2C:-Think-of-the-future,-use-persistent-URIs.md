@@ -16,6 +16,8 @@ We recommend the Dutch URI Strategy or the (see Evidence).
 
 #####How to test
 
+Testing a URI-strategy is done using...
+
 #####Evidence
 
 The best URI-strategy is the ....
