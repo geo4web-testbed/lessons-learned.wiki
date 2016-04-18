@@ -46,5 +46,7 @@ After registering an XML sitemap at Google or BING, from that point in time the 
 
 ![Google Search Console](https://github.com/geo4web-testbed/lessons-learned/blob/master/google_search_console_indexation.PNG)
 
-**Evidence**
-...
+#####Evidence
+Some examples of XML sitemaps for spatial datasets can be found here:
+* https://geo4web.apiwise.nl/sitemap.xml.gz
+* https://geo4web.apiwise.nl/sitemap.gemeente.xml.gz
