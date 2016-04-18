@@ -3,12 +3,12 @@
 
 #####Why
 The transformation to the schema.org ontology is relevant since it is the vocabulary understood,
-and as a result mandated, by the search engines. The scope of Schema.org is to provide a
+and as a result mandated, by the search engines. The scope of Schema.org is to provide an
 extensive data model of objects commonly advertised on the web. Not all OGC feature types
 and properties can be transformed without loss of information to schema.org. For that
 reason schema.org supports extensions.
 
-A shared markup vocabulary makes easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure. [Schema.org](http://schema.org)
+A shared markup vocabulary makes it easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure. [Schema.org](http://schema.org)
 
 #####Intended outcome
 Structured data including the Schema.org markup.
