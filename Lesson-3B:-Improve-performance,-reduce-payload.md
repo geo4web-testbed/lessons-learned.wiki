@@ -11,10 +11,10 @@ Good performance, fast data loading due to server-side data reduction and simpli
 #####Possible approach
 Use these tips & tricks to reduce data:
 
-*[Compression](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#http-compression): use HTTP compression techniques to improve transfer speed and bandwidth utilization. 
-*[Simplification](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#precision): simplify geometric shapes and lower coordinate precision to reduce response size.
-*[Filtering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#filtering): let users include filters in their requests based on space, theme, and time.
-*[Clustering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#geohash): use server-side clustering, that is geohashing.
+* [Compression](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#http-compression): use HTTP compression techniques to improve transfer speed and bandwidth utilization. 
+* [Simplification](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#precision): simplify geometric shapes and lower coordinate precision to reduce response size.
+* [Filtering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#filtering): let users include filters in their requests based on space, theme, and time.
+* [Clustering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#geohash): use server-side clustering, that is geohashing.
 
 #####How to test
 It depends on the purpose, zoom levels and so forth which compression, simplification or reduction is the best.
