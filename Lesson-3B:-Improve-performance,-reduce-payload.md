@@ -33,7 +33,7 @@ The compressed geometry of the GeoJSON feature ([16Kb](https://github.com/geo4we
 
 ![Compressed feature](https://github.com/geo4web-testbed/lessons-learned/blob/master/compressed.png)
 
-So we have reduced the file size of the GeoJSON feature to 12% of its original size. Now we zoom in...
+So we have reduced the file size of the GeoJSON feature to 12% of its original size.<br />Now we zoom in...
 
 ![Zoom in](https://github.com/geo4web-testbed/lessons-learned/blob/master/zoom1.png)
 
