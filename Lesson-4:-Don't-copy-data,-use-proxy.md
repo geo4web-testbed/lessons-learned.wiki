@@ -23,7 +23,7 @@ combined efforts of
 ● schema transformation and
 ● formatserialisation.
 
-*[Content negotiation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation)* plays an important role in this area.
+**[Content negotiation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation)** plays an important role in this area.
 
 
 
