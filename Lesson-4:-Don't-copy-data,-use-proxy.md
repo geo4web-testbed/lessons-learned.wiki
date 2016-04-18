@@ -24,3 +24,4 @@ An essential part of the proxies is to transform between the resources, their re
 Most of the challenges are in how the standards (CSW, WFS, GML, iso19139, INSPIRE) are currently (poorly) implemented in various implementations 
 
 #####Evidence
+Read full details [here](https://github.com/geo4web-testbed/topic4/blob/master/spatial-data-on-the-web-using-sdi-report.pdf)
