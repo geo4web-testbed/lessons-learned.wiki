@@ -42,7 +42,7 @@ anymore.
 
 **How to test**
 
-After registering an XML sitemap at Google or BING, from that point in time the crawling and indexation status has been monitored on Google and Bing Webmaster tools.
+After registering an XML sitemap at Google or BING, from that point in time the crawling and indexation status is monitored on Google and Bing Webmaster tools.
 
 ![Google Search Console](https://github.com/geo4web-testbed/lessons-learned/blob/master/google_search_console_indexation.PNG)
 
