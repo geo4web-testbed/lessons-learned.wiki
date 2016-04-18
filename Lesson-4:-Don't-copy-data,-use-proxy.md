@@ -1,4 +1,4 @@
-> _Last but not least: DO NOT COPY DATA!_
+> _Last but not least: DO NOT COPY DATA!_ Instead use a linked-data-proxy-approach as intermediate layer between traditional OGC web services and web developers and applications.
 
 #####Why
 
@@ -12,6 +12,8 @@ CSW, WFS, GML, iso19139, INSPIRE conventions are quite fit for being used as a b
 To establish that intermediate layer, proxies are introduced on top of the WFS (data service)
 and CSW (metadata service) so the contained resources are made available for other
 communities and supporting the practices they follow.
+
+![Linked Data Proxy Approach](https://github.com/geo4web-testbed/lessons-learned/blob/master/proxy_approach.PNG)
 
 An essential part of the proxies is to transform between the resources, their representations
 as published by the proxies and their hypermedia controls on one hand and the OGC web
