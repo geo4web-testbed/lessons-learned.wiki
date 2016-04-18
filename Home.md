@@ -13,8 +13,8 @@ This is something what most authorities do: drop the data on the WWW in the mann
 Publishing data as open data is one thing, but then you're not there yet.
 
 * Option 2) put your spatial dataset on the web, so that OTHERS can get the most out. 
-Notice the difference: make it _available_ for use as in option 1 or make it _suitable_ for use as in option 2. 
+This may be asking a little more effort, but with the lessons learned from our testbed we hope to give some handles in order to achieve this anyway.
 
-Option 2 may be asking a little more effort, but with the lessons learned we hope to give some handles in order to achieve this anyway.
-
+And notice the difference: make it _available_ for use as in option 1 or make it _suitable_ for use as in option 2. What do you choose?
+ 
 Spatial data is seen as something difficult. But eventually, it is just data. That is why we try to avoid to talk about spatial data. Because the lessons learned also apply to any other data sets. 
