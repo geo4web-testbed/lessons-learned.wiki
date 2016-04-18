@@ -5,7 +5,7 @@ When copying and converting data, errors can occur. Using a proxy on traditional
 Furthermore, it improves crawlability, linkability and usabilaty of current spatial data infrastructures (SDIs).
 
 #####Intended outcome
-
+The Linked Data Proxy approach as intermediate layer between data services and users.
 
 #####Possible approach
 CSW, WFS, GML, iso19139, INSPIRE conventions are quite fit for being used as a base for a Linked Data Proxy approach.
