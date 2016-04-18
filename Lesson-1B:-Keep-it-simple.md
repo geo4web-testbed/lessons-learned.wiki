@@ -38,8 +38,8 @@ After uploading a spatial data set,
     }` <br />to reproject GeoJSON-features to WGS'84.
 
 
-![Rijksdriehoekstelsel](https://www.kadaster.nl/upload_mm/c/4/3/5965_fullimage_Coordinatenstelsel.gif)![WGS'84](http://mapserver.org/_images/grid-degrees.png)
-
+<img alt="Rijksdriehoekstelsel" src="https://www.kadaster.nl/upload_mm/c/4/3/5965_fullimage_Coordinatenstelsel.gif" width="250px" />
+<img alt="WGS'84" src="http://mapserver.org/_images/grid-degrees.png" width="250px" />
 
 #####How to test?
 Usability testing
