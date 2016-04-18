@@ -21,7 +21,7 @@ and response:<br />`HTTP/1.1 201 Created`<br />
 `Content-Type: application/json`<br /><br />
 
 * [URL based content-negotation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#url-based-content-negotiation):<br />
-Some clients insist to request specific media types using parameters in an URL.<br /><br />For example, <br /><br />http://definities.geostandaarden.nl/concepten/imgeo/doc/begrip/Bak<br /><br />directs to an normal HTML-page while<br /><br />http://definities.geostandaarden.nl/concepten/imgeo/doc/begrip/Bak?format=json<br /><br />will return JSON
+Some clients insist to request specific media types using parameters in an URL.<br /><br />For example, <br /><br />http://definities.geostandaarden.nl/concepten/imgeo/doc/begrip/Bak<br /><br />directs to an normal HTML-page while<br /><br />http://definities.geostandaarden.nl/concepten/imgeo/doc/begrip/Bak?format=json<br /><br />will return JSON.
 
 
 #####How to test
