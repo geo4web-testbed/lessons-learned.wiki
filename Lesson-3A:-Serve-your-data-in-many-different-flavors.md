@@ -13,9 +13,8 @@ Define a content-negotation strategy.
 
 More practically, use for example
 
-[
+[Accept-headers](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#accept-header):
 
-<table style="border: 0px"><tr><td>
 Request:
 
 `POST /blog/posts`
@@ -25,10 +24,16 @@ Request:
 ``
 `{"title":"Hello World!","body":"This is my first post!"}`
 
-</td><td>
+
 Response:
 
-</td></tr></table>
+`HTTP/1.1 201 Created
+`Content-Type: application/json
+`Content-Length: 65
+`Connection: close
+`
+`{"id":"1","title":"Hello World!","body":"This is my first post!"}
+
 
 
 [URL based content-negotation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#url-based-content-negotiation):
