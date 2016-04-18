@@ -1,12 +1,10 @@
 > _Publish data in registraties on unique persistent URIs to ensure links between data sets are available, attainable and sustainable in the future._
 
 #####Why
-
-Registries, and especially the base registries, need proper uri management. Records should be made available on a unique persistent uri, which enables to link registries to registries.
+Using URIs, you can link to something in a unique way and therefore uniquely distinguished. You need to use stable HTTP URIs for geo-objects and datasets in order to keep the links in future-proof and reliable.
 
 #####Intended outcome
-
-
+Registries, and especially the base registries, have proper uri management. Records are made available on a unique persistent uri, which enables to link registries to registries.
 
 #####Possible approach
 Publishing data records on unique persistent URIs require a strategy, that is [URI strategy](https://github.com/geo4web-testbed/topic3/wiki/URI-Strategy). 
