@@ -5,7 +5,7 @@ Because different users have different tasks, qualifications and responsibilitie
 
 #####Intended outcome
 
-A platform in which each user is assigned access right to data and feautures consistent with its role. 
+A platform in which each user is assigned access rights to data and features consistent with his or her role. 
 
 #####Possible approach
 Grant privileges and roles to users (aka user management), for example work with a base layer and an edit/annotation layer, whereby the owner of the dataset (who is responsible for the correctness of the data) can commit changes made by an ordinary user from the edit layer to the base layer.
