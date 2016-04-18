@@ -13,10 +13,10 @@ This LDP-approach puts an intermediate layer on top of for example a WFS (data s
 
 ![Linked Data Proxy Approach](https://github.com/geo4web-testbed/lessons-learned/blob/master/proxy_approach.PNG)
 
-An essential part of the proxies is to transform between the resources, their representations as published by the proxies and their hypermedia controls on one hand and the OGC web service requests and response messages and formats. Transformations are usually combined efforts of
+An essential part of the proxies is to transform between the resources, their representations as published by the proxies and their hypermedia controls on one hand and the OGC web service requests and response messages and formats on the other. Transformations are usually combined efforts of
 * selection using queries
 * schema transformation and
-* formatserialisation.
+* format serialisation.
 
 **[Content negotiation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation)** plays an important role in this area.
 
