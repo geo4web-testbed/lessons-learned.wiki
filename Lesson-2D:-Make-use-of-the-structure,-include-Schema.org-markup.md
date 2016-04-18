@@ -1,4 +1,4 @@
-> _ Structure_ 
+> Structure your data in a way search engines understand. Use Schema.org markup.
 
 
 #####Why
@@ -8,14 +8,10 @@ extensive data model of objects commonly advertised on the web. Not all OGC feat
 and properties can be transformed without loss of information to schema.org. For that
 reason schema.org supports extensions.
 
-A shared markup vocabulary makes easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure.
-
-See [Schema.org](http://schema.org)
+A shared markup vocabulary makes easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure. [Schema.org](http://schema.org)
 
 #####Intended outcome
-Structured data
-
-
+Structured data including the Schema.org markup.
 
 #####Possible approach
 
