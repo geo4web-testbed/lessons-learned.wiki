@@ -2,22 +2,38 @@
 
 
 #####Why
-Search engine  structured data
+The transformation to the schema.org ontology is relevant since it is the vocabulary understood,
+and as a result mandated, by the search engines. The scope of Schema.org is to provide a
+extensive data model of objects commonly advertised on the web. Not all OGC feature types
+and properties can be transformed without loss of information to schema.org. For that
+reason schema.org supports extensions.
 
+A shared markup vocabulary makes easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure.
+
+See [Schema.org](http://schema.org)
 
 #####Intended outcome
+Structured data
+
+
 
 #####Possible approach
 
-You can find relevant Schema.org classes [here](https://github.com/geo4web-testbed/topic3/wiki/Relevant-Schema.org-classes-&-properties).
-[GeoJSON2SchemaOrg converter](https://github.com/geo4web-testbed/topic3/tree/develop/geojson2schemaorg)
+Step 1 is mapping features in datasets to schema.org. For example:
 
-_"Schema.org is a joint effort, in the spirit of sitemaps.org, to improve the web by creating a structured data markup schema supported by major search engines. On-page markup helps search engines understand the information on web pages and provide richer search results. A shared markup vocabulary makes easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure._"
+![Schema.org mapping](https://github.com/geo4web-testbed/lessons-learned/blob/master/schema_org_mapping.PNG)
 
 You can find relevant Schema.org classes [here](https://github.com/geo4web-testbed/topic3/wiki/Relevant-Schema.org-classes-&-properties).
+
+Extensions:
+
+
+
+A GeoJSON to Schema.org converter is available [here](https://github.com/geo4web-testbed/topic3/tree/develop/geojson2schemaorg).
+
 
 #####How to test
-
+[GeoJSON2SchemaOrg converter](https://github.com/geo4web-testbed/topic3/tree/develop/geojson2schemaorg)
 
 
 #####Evidence
