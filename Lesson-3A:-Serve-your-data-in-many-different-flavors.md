@@ -9,18 +9,18 @@ In most of the cases the scope of the project limits as much as possible to 1. I
 Make it flexible to switch between different flavors to serve the large set of unknown developers and devices.
 
 #####Possible approach
-Flavors:
+Use content-negotation
 
-Request:
+For example using 
 
-
-
-Response:
+Accept-headers:
 
 
-Use:
-- Content-negotation using accept-headers
-- Parametrized formats and selection queries
+
+Parametrized formats 
+
+
+Selection queries
 
 #####How to test
 
