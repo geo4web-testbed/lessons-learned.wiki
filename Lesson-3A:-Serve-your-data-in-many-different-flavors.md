@@ -11,41 +11,22 @@ Flexibility to switch between different data flavors to serve the large set of u
 #####Possible approach
 Define a content-negotation strategy. 
 
-More practically, use for example
+More practically, use 
 
-[Accept-headers](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#accept-header):
+[Accept-headers](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#accept-header):<br />
+The Accept header tells the server what file formats, or more correctly MIME-types, the browser is looking for. 
 
-Request:
+For example an request for a (Geo)JSON-response:
 
-`POST /blog/posts`<br />
+`GET /data/object`<br />
 `Accept: application/json`<br />
-`Content-Type: application/json`<br />
-`Content-Length: 57`<br />
-``<br />
-`{"title":"Hello World!","body":"This is my first post!"}`
 
-
-Response:
+and response:
 
 `HTTP/1.1 201 Created`<br />
 `Content-Type: application/json`<br />
-`Content-Length: 65`<br />
-`Connection: close`<br />
-``<br />
-`{"id":"1","title":"Hello World!","body":"This is my first post!"}`<br />
-
-
 
 [URL based content-negotation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#url-based-content-negotiation):
-
-
-
-
-
-
-Parametrized formats:
-
-
 
 
 
