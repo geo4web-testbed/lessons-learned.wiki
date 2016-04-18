@@ -7,7 +7,7 @@ For wide adaption you need to know who may want to use it, how and when. But now
 See also: https://github.com/geo4web-testbed/topic3/wiki/Large-Set-of-Unknown-Clients#large-set-of-unknown-developer.
 
 #####Intended outcome
-Servicing the large set of unknown developers and devices 
+One important aspect here is the Time To First Successful Call (TTFSC). Being capable of doing a successful request to the API within a few minutes will increase the chances that the developer will stick to your API.
 
 #####Possible approach
 To help developers on their way to get started with your data, you need to provide good documentation, code examples and so forth with your dataset (API). This will improve the [Developer Experience (DX)](https://github.com/geo4web-testbed/topic3/wiki/Developer-Experience).
