@@ -1,4 +1,4 @@
-> _Publish data in registers at unique persistent URIs to ensure links between data sets are available, attainable and sustainable in the future._
+> _Publish data in registries at unique persistent URIs to ensure links between data sets are available, attainable and sustainable in the future._
 
 #####Why
 Using URIs, you can link to something in a unique way and therefore uniquely distinguished. You need to use stable HTTP URIs for spatial objects and datasets in order to keep the links future-proof and reliable.
