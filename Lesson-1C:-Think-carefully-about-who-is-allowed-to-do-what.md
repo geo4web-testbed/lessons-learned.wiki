@@ -10,9 +10,9 @@ A platform in which each user is assigned access right to data and feautures con
 #####Possible approach
 Grant privileges and roles to users (aka user management), for example work with a base layer and an edit layer, whereby the owner of the dataset (who is responsible for the correctness of the data) can commit changes made by an ordinary user from the edit layer to the base layer.
 
-######How to test
+#####How to test
 User requirement scoping and usability testing.
  
-######Evidence
-
+#####Evidence
+...
 
