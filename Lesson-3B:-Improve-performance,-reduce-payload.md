@@ -33,28 +33,12 @@ The compressed geometry of the GeoJSON feature ([16Kb](https://github.com/geo4we
 
 ![Compressed feature](https://github.com/geo4web-testbed/lessons-learned/blob/master/compressed.png)
 
-Now we zoom in...
+So we have reduced the file size of the GeoJSON feature to 12% of its original size. Now we zoom in...
 
 ![Zoom in](https://github.com/geo4web-testbed/lessons-learned/blob/master/zoom1.png)
 
 On a 1:500-scale we see the difference...
 
 ![Zoom in](https://github.com/geo4web-testbed/lessons-learned/blob/master/zoom2.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Simplification factor and reduction of precision to 6 decimal places:
 
 
