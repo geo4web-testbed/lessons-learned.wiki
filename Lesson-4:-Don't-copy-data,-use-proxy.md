@@ -5,10 +5,28 @@
 
 #####Intended outcome
 
-#####Possible approach
 
-CSW, WFS, GML, iso19139, INSPIRE conventions are quite fit for being used as a base for a linked-data-proxy-approach, most of the challenges are in how the standards are currently (poorly) implemented in various implementations 
+#####Possible approach
+CSW, WFS, GML, iso19139, INSPIRE conventions are quite fit for being used as a base for a linked-data-proxy-approach.
+
+To establish that intermediate layer, proxies are introduced on top of the WFS (data service)
+and CSW (metadata service) so the contained resources are made available for other
+communities and supporting the practices they follow.
+
+An essential part of the proxies is to transform between the resources, their representations
+as published by the proxies and their hypermedia controls on one hand and the OGC web
+service requests and response messages and formats. Transformations are usually
+combined efforts of
+● selection using queries
+● schema transformation and
+● formatserialisation.
+
+Content negotiation plays an important role in this area.
+
+
+
 
 #####How to test
+Most of the challenges are in how the standards (CSW, WFS, GML, iso19139, INSPIRE) are currently (poorly) implemented in various implementations 
 
 #####Evidence
