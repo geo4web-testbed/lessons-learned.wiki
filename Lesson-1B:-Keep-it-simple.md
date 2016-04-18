@@ -38,8 +38,8 @@ After uploading a spatial data set,
     }` <br />to reproject GeoJSON-features to WGS'84.
 
 
-<img alt="Rijksdriehoekstelsel" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/RDbounds.png/260px-RDbounds.png" width="350px" />
-<img alt="WGS'84" src="http://mapserver.org/_images/grid-degrees.png" width="250px" />
+<img alt="Rijksdriehoekstelsel" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/RDbounds.png/260px-RDbounds.png" height="250px" />
+<img alt="WGS'84" src="http://mapserver.org/_images/grid-degrees.png" height="250px" />
 
 #####How to test?
 Usability testing
