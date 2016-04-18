@@ -9,11 +9,11 @@ Registries, and especially the base registries, have proper uri management. Reco
 #####Possible approach
 Publishing data records on unique persistent URIs require a strategy, that is a [URI strategy](https://github.com/geo4web-testbed/topic3/wiki/URI-Strategy). For example using the [Dutch Linked Data URI Strategy](http://www.pilod.nl/w/images/a/aa/D1-2013-09-19_Towards_a_NL_URI_Strategy.pdf):
 
-Generic URI:
+URI:
 * /id/{resource} 303 redirect to /doc/{resource}
 * /doc/{resource}
 
-Example URI:
+Example:
 [https://geo4web.apiwise.nl/gemeente/GM0307](https://geo4web.apiwise.nl/gemeente/GM0307)
 
 ![URI CBS Amersfoort](https://github.com/geo4web-testbed/lessons-learned/blob/master/URI_CBS_Amersfoort.PNG)
