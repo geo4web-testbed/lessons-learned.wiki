@@ -2,20 +2,27 @@
 
 #####Why?
 Internal links in the dataset implicate that there are other resources in the dataset as well.
-
-External links give higher page ranks
 Crawlers can use these links to navigate to the resources, for example when there is pagination in place.
+
+If external sites link to your resources, chances are that crawlers already know these sites and follow the links to your resources. 
 
 Also, linking data sets enables to gain new insights and creating valuable and structured information. 
 
 #####Intended outcome
 
-Linked data sets, high(er) page ranks.
+Linked data sets, and high(er) page ranks.
 
 #####Possible approach
+Separate data sets can be linked together to one data set if they both rely on the same principles. 
 
-Ontologies and metadata
-Linked Data - use internal links which requires a URI-strategy.
+The RDF framework dictates that the data is recorded according to the triple sequence of subject,
+predicate, object. 
+
+Links are established via HTTP resolvable identifiers in RDF triple statements, for example:[http://www.ldproxy.net/bag/inspireadressen/inspireadressen.1/](http://www.ldproxy.net/bag/inspireadressen/inspireadressen.1/)
+
+When these addresses are resolved the RDF data must be retrieved.
+
+To improve discoverability, backward and forward linking is advised.
 
 #####How to test
 
