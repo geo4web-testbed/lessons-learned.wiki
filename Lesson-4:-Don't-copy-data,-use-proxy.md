@@ -1,4 +1,4 @@
-> _Last but not least: DO NOT COPY DATA!_ <br/> Instead use a linked-data-proxy-approach as intermediate layer between traditional OGC web services and web developers and applications.
+> _Last but not least: DO NOT COPY DATA!_ <br/> Instead use a Linked Data Proxy approach as intermediate layer between traditional OGC web services and web developers and applications.
 
 #####Why
 
@@ -7,8 +7,9 @@
 
 
 #####Possible approach
-CSW, WFS, GML, iso19139, INSPIRE conventions are quite fit for being used as a base for a linked-data-proxy-approach.
+CSW, WFS, GML, iso19139, INSPIRE conventions are quite fit for being used as a base for a Linked Data Proxy approach.
 
+ach.This linked-data-proxy-approach
 To establish that intermediate layer, proxies are introduced on top of the WFS (data service)
 and CSW (metadata service) so the contained resources are made available for other
 communities and supporting the practices they follow.
