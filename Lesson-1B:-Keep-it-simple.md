@@ -28,6 +28,11 @@ Geography Markup Language (GML):
 
 Alternatively if the CRS is missing, you could more or less distract or predict the CRS based on the user profile. For example, a user from The Netherlands will most likely upload a spatial dataset having CRS [WGS'84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84) (EPSG:4326), with coordinates between -90;+90 (lat) and -180;+180 (lon) or CRS [Rijksdriehoekstelsel](https://en.wikipedia.org/wiki/Geography_of_the_Netherlands#Statistics) with  coordinates between 0,000;300,000 (x) and 300,000;600,000 (y).
 
+
+<img alt="Rijksdriehoekstelsel" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/RDbounds.png/260px-RDbounds.png" height="250px" />
+<img alt="WGS'84" src="http://mapserver.org/_images/grid-degrees.png" height="250px" />
+
+
 After uploading a spatial data set, 
 * a coordinate transformation can be runned on the dataset, for example using PostGIS `ST_Transform(geom, 4326)` to transform geometry to CRS WGS'84.
 * the dataset can be reprojected upon visualization, for example using Leaflet plugin [Proj4Leaflet](https://github.com/kartena/Proj4Leaflet) by adding <br />`'crs': {
@@ -36,10 +41,6 @@ After uploading a spatial data set,
         'name': 'urn:ogc:def:crs:EPSG::4326'
       }
     }` <br />to reproject GeoJSON-features to WGS'84.
-
-
-<img alt="Rijksdriehoekstelsel" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/RDbounds.png/260px-RDbounds.png" height="250px" />
-<img alt="WGS'84" src="http://mapserver.org/_images/grid-degrees.png" height="250px" />
 
 #####How to test?
 Usability testing
