@@ -1,4 +1,4 @@
-> _The Internet is a powerful tool for sharing digital information. We would also like to use that power of the web to improve access to geo-information. But how can we do? Here you can read about the lessons learned from the _Geodata on the Web_ testbed._ 
+> _The Internet is a powerful tool for sharing digital information. We would also like to use that power of the web to improve access to geo-information. But how can we do? Here you can read about the lessons learned from the _Spatial data on the Web testbed._ 
 
 As you read this, most likely you are a spatial data owner or data provider and think about publishing your spatial data set as _open data_ on the WWW. 
 
