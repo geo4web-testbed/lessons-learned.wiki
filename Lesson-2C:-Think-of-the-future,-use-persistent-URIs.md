@@ -18,6 +18,8 @@ Generic URI:
 Example URI:
 [https://geo4web.apiwise.nl/gemeente/GM0307](https://geo4web.apiwise.nl/gemeente/GM0307)
 
+![URI CBS Amersfoort](https://github.com/geo4web-testbed/lessons-learned/blob/master/URI_CBS_Amersfoort.PNG)
+
 #####How to test
 Several flavors exist but we recommend to the use Dutch URI Strategy as it was indexed by Google relatively fast.
 Read more [here](http://www.slideshare.net/DimitrivanHees/crawlable-spatial-data-geo4web-research-topic-3) 
