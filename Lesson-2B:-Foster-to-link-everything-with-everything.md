@@ -22,6 +22,15 @@ Links are established via HTTP resolvable identifiers in RDF triple statements, 
 
 To improve discoverability, backward and forward linking is advised.
 
+Example JSON-LD:
+
+`{"@context": "http://schema.org",`<br />
+`"@id": "<http://the_Bekendmakingen_base_uri/the_Report_identifier> ",<br />
+`"contentLocation": {<br />
+`"@id": "<http://the_BAG_base_uri/the_Place_identifier>"<br />
+`}<br />
+`}<br />
+
 #####How to test
 ...
 
