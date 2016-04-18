@@ -1,4 +1,4 @@
-> _A spatial data publication platform is an online platform which different users enables to publish, view or edit spatial data. To make the platform succesfull and widely supported, the platform must meet user’s needs and be adapted to user’s expertise and tasks._
+> _A spatial data publication platform is an online platform which enables different users to publish, view or edit spatial data. To make the platform succesfull and widely supported, the platform must meet user’s needs and be adapted to user’s expertise and tasks._
 
 #####Why?
 
