@@ -7,9 +7,7 @@ Using URIs, you can link to something in a unique way and therefore uniquely dis
 Registries, and especially the base registries, have proper uri management. Records are made available on a unique persistent uri, which enables to link registries to registries.
 
 #####Possible approach
-Publishing data records on unique persistent URIs require a strategy, that is [URI strategy](https://github.com/geo4web-testbed/topic3/wiki/URI-Strategy). 
-
-Using the _Dutch Linked Data URI Strategy_:
+Publishing data records on unique persistent URIs require a strategy, that is a [URI strategy](https://github.com/geo4web-testbed/topic3/wiki/URI-Strategy). For example using the _Dutch Linked Data URI Strategy_:
 
 Generic URI:
 * /id/{resource} 303 redirect to /doc/{resource}
