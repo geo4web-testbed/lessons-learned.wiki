@@ -14,7 +14,17 @@ clear language, unambiguous terms, understandable interface, proper use of the d
 
 #####Possible approach
 
-Metadata in the form of definitions (sort of dictionary), see for example http://definities.geostandaarden.nl in which  the concepts, definitions and mutual relations of Dutch geo-information models are included.
+Provide metadata in the form of definitions of concepts in your dataset (sort of dictionary).
+
+See for example http://definities.geostandaarden.nl. In this online dictionary includes the concepts, definitions and mutual relations of Dutch geo-information models.
+
+
+![Definitions of concept in http://definities.geostandaarden.nl](https://github.com/geo4web-testbed/lessons-learned/blob/master/definities_geostandaardenNL_bak.PNG)
+
+
+
+
+
 
 Additionaly, you may choose to not bother normal users with specialist and formal language in your spatial data publication platform. In that case you may translate concept on the basis of a user profile using. For example, create a link table to convert from formal designation 'greening' to plain language 'park'. 
 
