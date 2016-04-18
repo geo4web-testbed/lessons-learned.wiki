@@ -1,4 +1,4 @@
-> Structure your data in a way search engines understand. Use Schema.org markup.
+> _Structure your data in a way search engines understand. Use Schema.org markup._
 
 
 #####Why
