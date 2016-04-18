@@ -14,7 +14,7 @@ Create an XML-sitemap for each URL (`<uri>` » `<loc>`) you want to be crawled.
 Add additional metadata to each URL:
 
 - `<lastmod>`: denotes when the data is last updated here. (for spatial data, put the date it is collected / measured).
-- `<changefreq>`: denotes how often is the data updated.
+- `<changefreq>`: denotes how often the data is updated.
 - `<priority>`: priority related to other URL's in the sitemap
 
 Example:<br />
