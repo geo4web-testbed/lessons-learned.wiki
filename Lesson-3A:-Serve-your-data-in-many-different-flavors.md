@@ -6,22 +6,25 @@ In most of the cases the scope of the project limits as much as possible to 1. I
 
 
 #####Intended outcome
-Make it flexible to switch between different flavors to serve the large set of unknown developers and devices.
+Flexibility to switch between different data flavors to serve the large set of unknown developers and devices.
 
 #####Possible approach
-Use content-negotation
+Define a content-negotation strategy. 
 
-For example using 
+More practically use for example
 
 Accept-headers:
 
 
 
-Parametrized formats 
+Parametrized formats:
 
 
-Selection queries
+
+
 
 #####How to test
+...
 
 #####Evidence
+...
