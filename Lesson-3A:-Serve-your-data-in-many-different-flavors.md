@@ -16,7 +16,7 @@ More practically, use
 [Accept-headers](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#accept-header):<br />
 The Accept header tells the server what file formats, or more correctly MIME-types, the browser is looking for. 
 
-For example an request for a (Geo)JSON-response:
+For example an request for a (Geo)JSON data object:
 
 `GET /data/object`<br />
 `Accept: application/json`<br />
