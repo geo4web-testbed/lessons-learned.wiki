@@ -25,11 +25,10 @@ Step 1 is mapping features in datasets to schema.org. For example:
 
 You can find relevant Schema.org classes [here](https://github.com/geo4web-testbed/topic3/wiki/Relevant-Schema.org-classes-&-properties).
 
-Extensions:
-
-
-
 A GeoJSON to Schema.org converter is available [here](https://github.com/geo4web-testbed/topic3/tree/develop/geojson2schemaorg).
+
+Not all OGC feature types and properties can be transformed without loss of information to schema.org. For that
+reason schema.org supports [extensions](https://schema.org/docs/extension.html).
 
 
 #####How to test
