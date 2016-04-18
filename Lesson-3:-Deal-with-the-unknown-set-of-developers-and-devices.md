@@ -2,12 +2,12 @@
 
 #####Why
 Put something on the internet and basically everyone can reach it. The same applies if you publish a dataset as open data. 
-For wide adaption you need to know who, how and when it may want to use. But nowadays, by opening up software systems and using a supply-driven approach, every developer in the world could implement and embed your data on every. This means a publisher should manage the community, and take certain security and performance risks into account.
+For wide adaption you need to know who may want to use it, how and when. But nowadays, by opening up software systems and using a supply-driven approach, every developer in the world could implement and embed your data on every device. This means a publisher should manage the community, and take certain security and performance risks into account.
 
 See also: https://github.com/geo4web-testbed/topic3/wiki/Large-Set-of-Unknown-Clients#large-set-of-unknown-developer.
 
 #####Intended outcome
-Servicing the large set of unknown developers and devices at its beck and call
+Servicing the large set of unknown developers and devices 
 
 #####Possible approach
 To help developers on their way to get started with your data, you need to provide good documentation, code examples and so forth with your dataset (API). This will improve the [Developer Experience (DX)](https://github.com/geo4web-testbed/topic3/wiki/Developer-Experience).
