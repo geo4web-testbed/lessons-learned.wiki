@@ -11,6 +11,15 @@ Registries, and especially the base registries, need proper uri management. Reco
 #####Possible approach
 Publishing data records on unique persistent URIs require a strategy, that is [URI strategy](https://github.com/geo4web-testbed/topic3/wiki/URI-Strategy). 
 
+For example:
+
+_Dutch Linked Data URI Strategy_
+
+To test if the Dutch Linked Data URI Strategy is positive for crawlability.
+
+/id/{resource} 303 redirect to /doc/{resource}
+/doc/{resource}
+
 #####How to test
 
 
