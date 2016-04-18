@@ -1,7 +1,7 @@
 > _Users generally want things that are easy to learn and use. So keep your spatial data publication platform as simple as possible..._
 
 #####Why?
-Because different users have different expertise. So, do not bother users with specialist features, data or  in your their knowledge and skills. For example GIS-experts have more experience in editing and converting map objects than non-GIS-users. 
+Because different users have different expertise, knowledge and skills. So, do not bother users with specialist features or data. For example, GIS-experts have more experience in editing and converting map objects than non-GIS-users. 
 
 #####Intended outcome
 
