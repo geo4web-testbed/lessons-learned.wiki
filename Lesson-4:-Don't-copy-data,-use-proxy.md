@@ -1,7 +1,7 @@
 > _Last but not least: DO NOT COPY DATA!_ <br /><br /> _Instead use a Linked Data Proxy approach as intermediate layer between traditional OGC web services and webapps._
 
 #####Why
-
+This improves crawlability, linkability and usabilaty of current spatial data infrastructures (SDIs).
 
 #####Intended outcome
 
