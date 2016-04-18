@@ -7,9 +7,8 @@ If you publish your data on the Internet, and throw open the use of this data to
 
 #####Intended outcome
 
-A short _Time to First Succesfull Call_
-
-Short indexation period, high indexation frequency and high pagerank by various search engines.
+A short _Time to First Succesfull Call_, that is a short indexation period.
+Also high indexation frequency and high pagerank by various search engines.
 
 #####Possible approach
 Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
@@ -24,12 +23,7 @@ The following search engine-friendly tools may improve the discoverability and c
 </ol>
 
 #####How to test
-Evaluate your Time to First Succesfull 
-
-
-<small>Crawl Stats Report in the Google Search Console</small>
-
-Use different search engines to find your own data
+Evaluate your _Time to First Succesfull Call_ using Google and Bing Webmaster tools which monitor and point in the time the crawling and indexation status.
 
 #####Evidence
 
