@@ -17,22 +17,22 @@ More practically, use for example
 
 Request:
 
-`POST /blog/posts`
-`Accept: application/json`
-`Content-Type: application/json`
-`Content-Length: 57`
-``
+`POST /blog/posts`<br />
+`Accept: application/json`<br />
+`Content-Type: application/json`<br />
+`Content-Length: 57`<br />
+``<br />
 `{"title":"Hello World!","body":"This is my first post!"}`
 
 
 Response:
 
-`HTTP/1.1 201 Created
-`Content-Type: application/json
-`Content-Length: 65
-`Connection: close
-`
-`{"id":"1","title":"Hello World!","body":"This is my first post!"}
+`HTTP/1.1 201 Created`<br />
+`Content-Type: application/json`<br />
+`Content-Length: 65`<br />
+`Connection: close`<br />
+``<br />
+`{"id":"1","title":"Hello World!","body":"This is my first post!"}`<br />
 
 
 
