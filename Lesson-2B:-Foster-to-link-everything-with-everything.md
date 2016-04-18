@@ -8,15 +8,16 @@ Crawlers can use these links to navigate to the resources, for example when ther
 
 Also, linking data sets enables to gain new insights and creating valuable and structured information. 
 
-**Intended outcome**
+#####Intended outcome
+
 Linked data sets, high(er) page ranks.
 
-**Possible approach**
+#####Possible approach
+
 Ontologies and metadata
 Linked Data - use internal links which requires a URI-strategy.
 
+#####How to test
 
-
-**How to test**
-
-**Evidence**
+#####Evidence
+...
