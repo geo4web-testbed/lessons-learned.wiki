@@ -15,7 +15,7 @@ More practically, use for example
 
 [
 
-<table border="none"><tr><td>
+<table style="border: 0px"><tr><td>
 Request:
 
 `POST /blog/posts`
