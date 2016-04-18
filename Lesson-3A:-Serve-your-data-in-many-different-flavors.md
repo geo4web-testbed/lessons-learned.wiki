@@ -11,9 +11,30 @@ Flexibility to switch between different data flavors to serve the large set of u
 #####Possible approach
 Define a content-negotation strategy. 
 
-More practically use for example
+More practically, use for example
 
-Accept-headers:
+[
+
+<table border="none"><tr><td>
+Request:
+
+`POST /blog/posts`
+`Accept: application/json`
+`Content-Type: application/json`
+`Content-Length: 57`
+``
+`{"title":"Hello World!","body":"This is my first post!"}`
+
+</td><td>
+Response:
+
+</td></tr></table>
+
+
+[URL based content-negotation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#url-based-content-negotiation):
+
+
+
 
 
 
