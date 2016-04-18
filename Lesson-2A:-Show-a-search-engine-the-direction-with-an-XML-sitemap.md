@@ -30,7 +30,7 @@ Example:<br />
 
 See also: [sitemaps.org](http://www.sitemaps.org/protocol.html)
 
-However, XML-Sitemaps can be come very large for large (spatial) datasets.
+However, XML-Sitemaps can be come **very large** for large (spatial) datasets.
 
 A sitemap has a max size of 2500 web pages, the sitemap specification however supports
 the concept of pagination. In the previous version of the specification, a sitemap allowed to
