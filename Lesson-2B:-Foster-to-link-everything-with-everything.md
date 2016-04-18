@@ -18,9 +18,7 @@ Separate data sets can be linked together to one data set if they both rely on t
 The RDF framework dictates that the data is recorded according to the triple sequence of subject,
 predicate, object. 
 
-Links are established via HTTP resolvable identifiers in RDF triple statements, for example:[http://www.ldproxy.net/bag/inspireadressen/inspireadressen.1/](http://www.ldproxy.net/bag/inspireadressen/inspireadressen.1/)
-
-When these addresses are resolved the RDF data must be retrieved.
+Links are established via HTTP resolvable identifiers in RDF triple statements, for example:[http://www.ldproxy.net/bag/inspireadressen/inspireadressen.1/](http://www.ldproxy.net/bag/inspireadressen/inspireadressen.1/). When these addresses are resolved the RDF data must be retrieved.
 
 To improve discoverability, backward and forward linking is advised.
 
