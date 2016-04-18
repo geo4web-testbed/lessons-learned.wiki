@@ -32,7 +32,9 @@ reason schema.org supports [extensions](https://schema.org/docs/extension.html).
 
 
 #####How to test
-[GeoJSON2SchemaOrg converter](https://github.com/geo4web-testbed/topic3/tree/develop/geojson2schemaorg)
+[Google Structured Data Testing tool](https://developers.google.com/structureddata/
+testingtool/) 
 
+![Google Structured Data Testing tool](https://github.com/geo4web-testbed/lessons-learned/blob/master/google_search_console_structured_data.PNG)
 
 #####Evidence
