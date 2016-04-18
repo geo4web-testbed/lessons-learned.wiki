@@ -6,7 +6,7 @@ XML-sitemaps are an easy way to inform search engines about pages or data object
 
 #####Intended outcome
 
-Short indexation period, and periodically re-crawled (based on indicated indexation frequency).
+Short indexation period, and periodical re-crawling (based on indicated indexation frequency).
 
 **Possible approach**
 
