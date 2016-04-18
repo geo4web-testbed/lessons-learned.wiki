@@ -7,8 +7,7 @@ If you publish your data on the Internet as open data, then presumably you want 
 
 #####Intended outcome
 
-A short _Time to First Succesfull Call_, that is a short indexation period.
-Also high indexation frequency and high pagerank by various search engines.
+Short indexation period, high indexation frequency and high pageranks by various search engines.
 
 #####Possible approach
 Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
