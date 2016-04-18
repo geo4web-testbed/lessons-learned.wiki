@@ -9,22 +9,52 @@ Spatial datasets are often highly accurate, highly detailed and are quite large 
 Good performance, fast data loading due to server-side data reduction and simplification.
 
 #####Possible approach
+Use these tips & tricks to reduce data:
 
-
-Data reduction -> compression
-Data simplification -> geometric.
+*[Compression](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#http-compression): use HTTP compression techniques to improve transfer speed and bandwidth utilization. 
+*[Simplification](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#precision): simplify geometric shapes and lower coordinate precision to reduce response size.
+*[Filtering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#filtering): let users include filters in their requests based on space, theme, and time.
+*[Clustering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#geohash): use server-side clustering, that is geohashing.
 
 #####How to test
-
+It depends on the purpose, zoom levels and so forth which compression, simplification or reduction is the best.
 
 #####Evidence
-Original CBS dataset, geometry of Amersfoort:
+
+Example simplification for CBS Gemeente Amersfoort: https://geo4web.apiwise.nl/gemeente/GM0307.
+
+Original geometry of the GeoJSON feature ([134Kb](https://github.com/geo4web-testbed/lessons-learned/blob/master/cbs_gm_amersfoort_nosimplification_coordprec15_epsg4326.geojson)):
+
+![Original feature](https://github.com/geo4web-testbed/lessons-learned/blob/master/fullhd.png)
+
+Using QGIS we apply a simplification factor of 1.0 and reduce the coordinate precision to 6 (default: 15).
+
+The compressed geometry of the GeoJSON feature ([16Kb](https://github.com/geo4web-testbed/lessons-learned/blob/master/cbs_gm_amersfoort_simplification_1-0_coordprec_6_epsg4326.geojson)):
+
+![Compressed feature](https://github.com/geo4web-testbed/lessons-learned/blob/master/compressed.png)
+
+Now we zoom in...
+
+![Zoom in](https://github.com/geo4web-testbed/lessons-learned/blob/master/zoom1.png)
+
+On a 1:500-scale we see the difference...
+
+![Zoom in](https://github.com/geo4web-testbed/lessons-learned/blob/master/zoom2.png)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
 Simplification factor and reduction of precision to 6 decimal places:
-
-
 
 
