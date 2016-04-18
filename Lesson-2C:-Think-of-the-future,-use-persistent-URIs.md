@@ -9,17 +9,17 @@ Registries, and especially the base registries, need proper uri management. Reco
 
 
 #####Possible approach
-Publishing data records on unique persistent URIs require a strategy: a URI-strategy. Several flavors exist, for example:
-
-
-We recommend the Dutch URI Strategy or the (see Evidence).
+Publishing data records on unique persistent URIs require a strategy, that is [URI strategy](https://github.com/geo4web-testbed/topic3/wiki/URI-Strategy). Several flavors exist but we recommend to the use Dutch URI Strategy as it was indexed by Google relatively fast.
 
 #####How to test
+
 
 Testing a URI-strategy is done using...
 
 #####Evidence
-We discovered that the ... is the best URI-strategy handled by search engines (and if we say search engines, we mostly mean Google or Bing).
+We discovered that the Dutch URI-strategy is handled very good by search engines (and if we say search engines, we mostly mean Google or Bing). 
+
+Read more [here](http://www.slideshare.net/DimitrivanHees/crawlable-spatial-data-geo4web-research-topic-3) 
 
 
 
