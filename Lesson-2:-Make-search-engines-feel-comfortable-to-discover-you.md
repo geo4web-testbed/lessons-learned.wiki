@@ -13,7 +13,7 @@ Also high indexation frequency and high pagerank by various search engines.
 #####Possible approach
 Support the discoverability and crawlability of your published dataset by search engines with tools and methods that meet how search engines work. 
 
-The following search engine-friendly tools may improve the discoverability and crawlability of your published dataset:
+The following search engine-friendly tips may improve the discoverability and crawlability of your published dataset:
 <ol type="A">
 <li> <a href="/geo4web-testbed/lessons-learned/wiki/Lesson-2A:-Show-a-search-engine-the-direction-with-an-XML-sitemap">Show a search engine the direction with an XML sitemap</a></li>
 <li><a href="/geo4web-testbed/lessons-learned/wiki/Lesson-2B:-Foster-to-link-everything-with-everything">Foster to link everything with everything</a></li>
