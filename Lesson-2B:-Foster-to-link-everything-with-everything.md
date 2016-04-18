@@ -13,7 +13,7 @@ Also, linking data sets enables to gain new insights and creating valuable and s
 Linked data sets, and high(er) page ranks.
 
 #####Possible approach
-Separate data sets can be linked together to one data set if they both rely on the same principles. 
+Separate data sets can be linked together set if they both rely on the same principles. 
 
 The RDF framework dictates that the data is recorded according to the triple sequence of subject,
 predicate, object. 
