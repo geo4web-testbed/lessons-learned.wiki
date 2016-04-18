@@ -1,7 +1,7 @@
 > _Publish data in registers at unique persistent URIs to ensure links between data sets are available, attainable and sustainable in the future._
 
 #####Why
-Using URIs, you can link to something in a unique way and therefore uniquely distinguished. You need to use stable HTTP URIs for geo-objects and datasets in order to keep the links in future-proof and reliable.
+Using URIs, you can link to something in a unique way and therefore uniquely distinguished. You need to use stable HTTP URIs for spatial objects and datasets in order to keep the links future-proof and reliable.
 
 #####Intended outcome
 Registries, and especially the base registries, have proper uri management. Records are made available on a unique persistent uri, which enables to link registries to registries.
