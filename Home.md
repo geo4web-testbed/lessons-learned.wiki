@@ -1,6 +1,6 @@
 > The Internet is a powerful tool for sharing digital information. We would also like to use that power of the web to improve access to geo-information. But how can we do? Here you can read about the lessons learned from the _Geodata on the Web_ testbed. 
 
-As you read this, most likely you are a spatial data owner or provider and think about publishing your spatial data set as open data on the WWW. 
+As you read this, most likely you are a spatial data owner or data provider and think about publishing your spatial data set as _open data_ on the WWW. 
 
 That's probably because you've heard that open data can create added value. Or because other people can create new applications using the same data. And this also fits in with the idea of 'one-time gathering for multiple use'.
 
