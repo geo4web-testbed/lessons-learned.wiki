@@ -15,15 +15,10 @@ More practically, use
 
 * [Accept-headers](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#accept-header):<br />
 The Accept header tells the server what file formats, or more correctly MIME-types, the browser is looking for. 
-For example an request for a (Geo)JSON data object:
-
-`GET /data/object`<br />
-`Accept: application/json`<br />
-
-and response:
-
-`HTTP/1.1 201 Created`<br />
-`Content-Type: application/json`<br />
+For example an request for a (Geo)JSON data object:<br />`GET /data/object`<br />
+`Accept: application/json`<br /><br />
+and response:<br />`HTTP/1.1 201 Created`<br />
+`Content-Type: application/json`<br /><br />
 
 * [URL based content-negotation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation#url-based-content-negotiation):<br />
 Some clients insist to request specific media types using parameters in an URL. 
