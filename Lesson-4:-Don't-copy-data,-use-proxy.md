@@ -1,4 +1,4 @@
-> _Last but not least: DO NOT COPY DATA!_ <br /><br /> _Instead use a Linked Data Proxy approach as intermediate layer between traditional OGC web services and web developers and applications._
+> _Last but not least: DO NOT COPY DATA!_ <br /><br /> _Instead use a Linked Data Proxy approach as intermediate layer between traditional OGC web services and webapps._
 
 #####Why
 
