@@ -1,7 +1,7 @@
 > _Last but not least: DO NOT COPY DATA!_ <br /><br /> _Instead use a Linked Data Proxy approach as intermediate layer between traditional data services and webapps._
 
 #####Why
-When copying and converting data, errors can occur. Using a proxy on traditional data services (for example OGC WFS),  data is taken from the source, but there are more options to make it suitable and usable for [the large set of unknown developers and devices](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-3:-Deal-with-the-unknown-set-of-developers-and-devices)developers and devices.
+When copying and converting data, errors can occur. Using a proxy on traditional data services (for example OGC WFS),  data is taken from the source, but there are more options to make it suitable and usable for [unknown developers and devices](https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-3:-Deal-with-the-unknown-set-of-developers-and-devices).
 This improves crawlability, linkability and usabilaty of current spatial data infrastructures (SDIs).
 
 #####Intended outcome
