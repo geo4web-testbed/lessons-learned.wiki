@@ -25,6 +25,7 @@ Some clients insist to request specific media types using parameters in an URL.<
 
 ![Bak in JSON](https://github.com/geo4web-testbed/lessons-learned/blob/master/bak_json.PNG)
 
+The second second phase of the testbed confirmed that the use of URL-based content negotiation should be discouraged.
 
 #####How to test
 ...
