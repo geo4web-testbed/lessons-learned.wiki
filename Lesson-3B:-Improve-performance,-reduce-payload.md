@@ -16,6 +16,8 @@ Use these tips & tricks to reduce data:
 * [Filtering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#filtering): let users include filters in their requests based on space, theme, and time.
 * [Clustering](https://github.com/geo4web-testbed/topic3/wiki/Performance-&-data-compactness#geohash): use server-side clustering, that is geohashing.
 
+Phase 2 of the testbed concluded that another way of reducing the payload can be publishing centroids instead of the full polygon. This is basically a geospatial transformation from polygons to points.
+
 #####How to test
 It depends on the purpose, zoom levels and so forth which compression, simplification or reduction is the best.
 
@@ -40,5 +42,4 @@ So we have reduced the file size of the GeoJSON feature to 12% of its original s
 On a 1:500-scale we see the difference...
 
 ![Zoom in](https://github.com/geo4web-testbed/lessons-learned/blob/master/zoom2.png)
-
 
