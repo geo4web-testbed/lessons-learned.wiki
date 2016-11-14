@@ -24,6 +24,8 @@ Furthermore, to make your data API better workable for a large group of develope
 
 The second phase of the testbed confirmed that this is perhaps the most important of the lessons learned with regards to software developers. Current data services in the testbed do not always apply these lessons learned and are difficult to use by a developer.
 
+All this is not only in the interest of the developers, but also of the data providers. For example, if a data provider does not document the limitations of his platform, web developers will go search for the limits themselves, which could result in unexpected high payload for the data platform.
+
 #####How to test
 The use of persona to define and test the Developer Experience is a powerful method that can be used when defining data APIs. Multiple personas can be used to represent different groups of developers, with different skills, and using different devices.
 
