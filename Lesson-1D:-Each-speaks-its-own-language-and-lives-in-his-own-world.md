@@ -9,8 +9,10 @@ So, it is al about semantics. It may happen that
 * two users use different names for the same meaning (synonymous), for example 'public lighting' and 'lamppost'.
 * two users use different meanings for the same name (homonymous), for example bank can refer to a the slope immediately bordering a stream course along which the water normally runs (river bank) or an institution for receiving, lending, exchanging, and safeguarding money.
 
+(Web) developers are not Geo-Information specialists, and also no Data Scientists or Linked Data experts. They will come to the platform with a different purpose in mind and looking for something that helps them solve a problem and quickly and easily as possible. Time is money, most likely. Possibly there are other alternatives, e.g. if it is too difficult just use Google Maps instead. "Free" data, or a free tier of a data service for development also helps.
+
 #####Intended outcome
-clear language, unambiguous terms, understandable interface, proper use of the data.
+clear language, targeted communication, unambiguous terms, understandable interface, proper use of the data.
 
 #####Possible approach
 
