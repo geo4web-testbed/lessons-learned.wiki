@@ -20,8 +20,10 @@ Furthermore, to make your data API better workable for a large group of develope
 <li><a href="https://github.com/geo4web-testbed/lessons-learned/wiki/Lesson-3B:-Improve-performance,-reduce-payload">Improve performance, reduce payload</a></li>
 </ol>
 
+The second phase of the testbed confirmed that this is perhaps the most important of the lessons learned with regards to software developers. Current data services in the testbed do not always apply these lessons learned and are difficult to use by a developer.
+
 #####How to test
-...
+The use of persona to define and test the Developer Experience is a powerful method that can be used when defining data APIs. Multiple personas can be used to represent different groups of developers, with different skills, and using different devices.
 
 #####Evidence
 ...
