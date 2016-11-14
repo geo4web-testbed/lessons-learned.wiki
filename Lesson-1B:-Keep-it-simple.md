@@ -39,6 +39,8 @@ After uploading a spatial data set,
       }
     }` <br />to reproject GeoJSON-features to WGS'84.
 
+In the second phase of the testbed we have seen how to simplify the implementation of Linked Geodata, which is notoriously complex usually. Examples can be found in chapter 5 of https://github.com/geo4web-testbed/topic1-task1/blob/master/report/main.pdf
+
 #####How to test?
 Usability testing
 
