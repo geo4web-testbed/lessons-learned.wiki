@@ -31,6 +31,8 @@ Example JSON-LD:
 ` }`<br />
 `}`<br />
 
+In the second phase of the Testbed we saw that the more traditional Semantic Web technologies like RDF and SPARQL are complicated for some developers, and following and reasoning across RDF links is not always easy. Therefore it is important to also consider alternatives such as the more simple REST and JSON.
+
 #####How to test
 ...
 
