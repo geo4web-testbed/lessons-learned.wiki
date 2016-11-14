@@ -33,6 +33,8 @@ Example JSON-LD:
 
 In the second phase of the Testbed we saw that the more traditional Semantic Web technologies like RDF and SPARQL are complicated for some developers, and following and reasoning across RDF links is not always easy. Therefore it is important to also consider alternatives such as the more simple REST and JSON.
 
+We also observed that automatic linking of concepts is hard, because the same text may mean different thing. For instance the municipality of Appingedam is denoted by multiple values such as ‘Appingedam’ and ‘GM0003’ (gemeentecode). At the same time, occurrences of the same string can denote different things (e.g., the area of Appingedam changes over time, the municipality of Appingedam is more than just the area of Appingedam, and a tourist uses ‘Appingedam’ to denote the center of Appingedam). The same is true for other value types, e.g., ‘1903’ may denote a year in the Gregorian calendar or the length of a road in meters.
+
 #####How to test
 ...
 
