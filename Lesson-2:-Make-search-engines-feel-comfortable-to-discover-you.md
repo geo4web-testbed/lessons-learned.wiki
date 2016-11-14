@@ -2,6 +2,8 @@
 
 #####Why?
 
+Not surprisingly the Internet is a (maybe the) major source of information for software developers. Books, if not for the most basic theories and concepts, are outdated in no time. Technology, toolkits, methodologies, and programming languages are changing very rapidly and the best place to find the most recent information is the Internet. So to be successful any publication platform and data or data service must be on the Web and be indexed by search engines. Proper metadata has to be provided to make that possible. Furthermore it needs to be expressed in the terminology familiar to the target audience since indexing and searching is mostly text based (this is mentioned in lesson 1D).
+
 Search engine friendly tools improve the crawlability of your published dataset.
 If you publish your data on the Internet as open data, then presumably you want it to be used. But then it is important that it can be found by others using a random search engine.  To get listed in a search engine, your data much be crawled first, so it needs to be discovered first.
 
