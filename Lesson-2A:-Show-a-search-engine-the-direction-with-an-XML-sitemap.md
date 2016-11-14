@@ -37,6 +37,8 @@ the concept of pagination. In the previous version of the specification, a sitem
 contain a spatial extent for a resource, but this functionality is not supported operational
 anymore.
 
+The second phase of the testbed suggests that, even though a sitemap is important, a human-readable "datamap" is at least as important, so that developers understand which data is available when they reach the site.
+ 
 **How to test**
 
 After registering an XML sitemap at Google or BING, from that point in time the crawling and indexation status is monitored on Google and Bing Webmaster tools.
