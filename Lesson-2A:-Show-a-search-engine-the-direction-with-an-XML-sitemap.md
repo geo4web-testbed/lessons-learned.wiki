@@ -37,9 +37,6 @@ the concept of pagination. In the previous version of the specification, a sitem
 contain a spatial extent for a resource, but this functionality is not supported operational
 anymore.
 
-
-<iframe src="www.geonovum.nl" width="200" height="200"></iframe>
-
 **How to test**
 
 After registering an XML sitemap at Google or BING, from that point in time the crawling and indexation status is monitored on Google and Bing Webmaster tools.
