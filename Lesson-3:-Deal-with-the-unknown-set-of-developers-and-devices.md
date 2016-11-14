@@ -10,7 +10,9 @@ See also: https://github.com/geo4web-testbed/topic3/wiki/Large-Set-of-Unknown-Cl
 One important aspect here is the Time To First Successful Call (TTFSC). Being capable of doing a successful request to the API within a few minutes will increase the chances that the developer will stick to your API.
 
 #####Possible approach
-To help developers on their way to get started with your data, you need to provide good documentation, code examples and so forth with your dataset (API). This will improve the [Developer Experience (DX)](https://github.com/geo4web-testbed/topic3/wiki/Developer-Experience).
+To help developers on their way to get started with your data, you need to provide good documentation, code examples and so forth with your dataset (API). This will improve the [Developer Experience (DX)](https://github.com/geo4web-testbed/topic3/wiki/Developer-Experience). 
+
+Options to filter the data should be clear to a developer. Even though the meaning of a dataset can be clear, it can still be a lot of work to fully understand its possibilities. Metadata should not only explain what the meaning is of a field, it should also include what form the data can take. For example, when data is categorized, a developer would like to know which categories exist. Or in the case of zip codes in the Netherlands, that the format is always four digits and two letters. When this information is available, developers will know what to expect, run into fewer errors and get what they want sooner.
 
 Furthermore, to make your data API better workable for a large group of developers and devices, you could follow these approaches:
 
