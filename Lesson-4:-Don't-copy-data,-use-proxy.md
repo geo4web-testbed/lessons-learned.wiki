@@ -20,6 +20,8 @@ An essential part of the proxies is to transform between the resources, their re
 
 **[Content negotiation](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation)** plays an important role in this area.
 
+The second phase of the testbed confirmed that the use of a proxy instead of creating a copy of the data is good advice. The API and implementation of the proxy should however be performant and memory efficient so that a developer will not be forced to download datasets from the proxy and thus still create copies of the data for use in applications. If needed the developer should be able to cache data and have a way to know when data is changed and contents of a cache must be updated. So the proxy should reflect more than only the data content.
+
 #####How to test
 Most of the challenges are in how the standards (CSW, WFS, GML, iso19139, INSPIRE) are currently (poorly) implemented in various implementations 
 
