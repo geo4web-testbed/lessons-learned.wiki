@@ -3,6 +3,8 @@
 #####Why
 Performance counts for developers. Why? Because performance counts for impatient users. 
 
+The only way a spatial data platform will work is if it performs well. What this performance should be, relates to the nature of the data set. Not every dataset needs to have an uptime of 100% and query speeds below 10ms. However, the authority of the dataset and the publisher of the spatial data, should be aware that developers will not use their data, if they cannot offer a reliable service.
+
 Spatial datasets are often highly accurate, highly detailed and are quite large in number of objects and megabytes. Suppose you have such a nice and superb HD data set, and have intentions to publish gigabytes of data on the web. If you do nothing about reduction or simplification, your dataset will be useless for quick-responsive apps and services.
 
 #####Intended outcome
@@ -42,4 +44,3 @@ So we have reduced the file size of the GeoJSON feature to 12% of its original s
 On a 1:500-scale we see the difference...
 
 ![Zoom in](https://github.com/geo4web-testbed/lessons-learned/blob/master/zoom2.png)
-
