@@ -26,6 +26,7 @@ A GeoJSON to Schema.org converter is available [here](https://github.com/geo4web
 Not all OGC feature types and properties can be transformed without loss of information to schema.org. For that
 reason schema.org supports [extensions](https://schema.org/docs/extension.html).
 
+In the second phase of the testbed we observed that domain experts include meaning into encodings like BU00030002 (BU = neighbourhood, 003 = Municipality with code 003, 00300 = a District in Municipality 003, 00300002 = a Neighbourhood in District 00300). In order to ‘open up’ this information to non-domain experts and machine processors, we have to interpret the meaning again by using a grammar.
 
 #####How to test
 [Google Structured Data Testing tool](https://developers.google.com/structureddata/
