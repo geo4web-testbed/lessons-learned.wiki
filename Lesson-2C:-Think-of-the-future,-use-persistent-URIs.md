@@ -9,6 +9,8 @@ Registries, and especially the base registries, have proper uri management. Reco
 #####Possible approach
 Publishing data records on unique persistent URIs requires a [URI strategy](https://github.com/geo4web-testbed/topic3/wiki/URI-Strategy). For example using the [Dutch Linked Data URI Strategy](http://www.pilod.nl/w/images/a/aa/D1-2013-09-19_Towards_a_NL_URI_Strategy.pdf):
 
+The second phase of the testbed suggests that with the uptake in https adoption it may be wise to use HTTPS IRIs in the near future. This would specifically be the case for authentic registers.
+
 URI:
 * /id/{resource} 303 redirect to /doc/{resource}
 * /doc/{resource}
@@ -23,7 +25,6 @@ Several flavors exist but we recommend to the use Dutch URI Strategy as it was i
 Read more [here](http://www.slideshare.net/DimitrivanHees/crawlable-spatial-data-geo4web-research-topic-3) 
 
 #####Evidence
-
 
 
 
