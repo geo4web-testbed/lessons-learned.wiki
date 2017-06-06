@@ -1,7 +1,7 @@
 > _Structure your data in a way search engines understand. Use Schema.org markup._
 
 
-#####Why
+##### Why
 The transformation to the schema.org ontology is relevant since it is the vocabulary understood,
 and as a result mandated, by the search engines. The scope of Schema.org is to provide an
 extensive data model of objects commonly advertised on the web. Not all OGC feature types
@@ -10,10 +10,10 @@ reason schema.org supports extensions.
 
 A shared markup vocabulary makes it easier for webmasters to decide on a markup schema and get the maximum benefit for their efforts. Search engines want to make it easier for people to find relevant information on the web. Markup can also enable new tools and applications that make use of the structure. [Schema.org](http://schema.org)
 
-#####Intended outcome
+##### Intended outcome
 Structured data including the Schema.org markup.
 
-#####Possible approach
+##### Possible approach
 
 Step 1 is mapping features in datasets to schema.org. For example:
 
@@ -28,10 +28,10 @@ reason schema.org supports [extensions](https://schema.org/docs/extension.html).
 
 In the second phase of the testbed we observed that domain experts include meaning into encodings like BU00030002 (BU = neighbourhood, 003 = Municipality with code 003, 00300 = a District in Municipality 003, 00300002 = a Neighbourhood in District 00300). In order to ‘open up’ this information to non-domain experts and machine processors, we have to interpret the meaning again by using a grammar.
 
-#####How to test
+##### How to test
 [Google Structured Data Testing tool](https://developers.google.com/structureddata/
 testingtool/) 
 
 ![Google Structured Data Testing tool](https://github.com/geo4web-testbed/lessons-learned/blob/master/google_search_console_structured_data.PNG)
 
-#####Evidence
+##### Evidence
