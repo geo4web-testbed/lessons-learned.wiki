@@ -1,10 +1,10 @@
 > _Finding something is much easier if you know where to go. Use XML-sitemaps to direct search engines to pages or data objects which are available for crawling._
 
-#####Why?
+##### Why?
 
 XML-sitemaps are an easy way to inform search engines about pages or data object you want to be crawled. An XML-sitemaps lists URLS and additional metadata about each URL. 
 
-#####Intended outcome
+##### Intended outcome
 
 Short indexation period, and periodical re-crawling (based on indicated indexation frequency).
 
@@ -45,7 +45,7 @@ After registering an XML sitemap at Google or BING, from that point in time the 
 
 ![Google Search Console](https://github.com/geo4web-testbed/lessons-learned/blob/master/google_search_console_indexation.PNG)
 
-#####Evidence
+##### Evidence
 Some examples of XML sitemaps for spatial datasets can be found here:
 * https://geo4web.apiwise.nl/sitemap.xml.gz
 * https://geo4web.apiwise.nl/sitemap.gemeente.xml.gz
