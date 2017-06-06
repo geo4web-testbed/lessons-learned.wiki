@@ -1,14 +1,14 @@
 > _So many developers and devices, so many flavors. Serve your data in as many flavors as possible to reach the widest possible audience._
 
-#####Why
+##### Why
 
 The scope of projects often limits the number of supported data formats as much as possible to 1. If that's the case, you should temper your expectations of adoption and make sure you leave room for future formats right from the beginning. This can be achieved by defining a good [**content-negotiation**](https://github.com/geo4web-testbed/topic3/wiki/Content-negotiation) strategy. 
 
 
-#####Intended outcome
+##### Intended outcome
 Flexibility to switch between different data flavors to serve the large set of unknown developers and devices.
 
-#####Possible approach
+##### Possible approach
 Define a content-negotation strategy. 
 
 More practically, use 
@@ -26,9 +26,3 @@ Some clients insist to request specific media types using parameters in an URL.<
 ![Bak in JSON](https://github.com/geo4web-testbed/lessons-learned/blob/master/bak_json.PNG)
 
 The second second phase of the testbed confirmed that the use of URL-based content negotiation should be discouraged.
-
-#####How to test
-...
-
-#####Evidence
-...
