@@ -1,13 +1,13 @@
 > _Users generally want things that are easy to learn and use. So keep your spatial data publication platform as simple as possible..._
 
-#####Why?
+##### Why?
 Because different users have different expertise, knowledge and skills. So, do not bother users with specialist features or data. For example, GIS-experts have more experience in editing and converting map objects than non-GIS-users. 
 
-#####Intended outcome
+##### Intended outcome
 
 A platform that enables to easily upload and publish spatial data sets. 
 
-#####Possible approach
+##### Possible approach
 Keep complicated stuff behind the front door.
 
 For example, do not ask users to fill in a coordinate reference system (CRS) when they upload a spatial data set.
@@ -41,8 +41,6 @@ After uploading a spatial data set,
 
 In the second phase of the testbed we have seen how to simplify the implementation of Linked Geodata, which is notoriously complex usually. Examples can be found in chapter 5 of https://github.com/geo4web-testbed/topic1-task1/blob/master/report/main.pdf
 
-#####How to test?
+##### How to test?
 Usability testing
 
-
-#####Evidence
